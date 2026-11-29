@@ -7120,8 +7120,8 @@
   }
  },
  "auto_pick": {
-  "cand": null,
-  "cand_n": 0,
+  "cand": "control",
+  "cand_n": 1,
   "history": [
    {
     "from": null,
@@ -8451,31 +8451,60 @@
     "to": "control",
     "ts_pt": "2026-11-27 14:01:01 PT",
     "why": "trend_down no longer qualifies"
+   },
+   {
+    "from": "control",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      5.76,
+      2
+     ],
+     "control": [
+      4.07,
+      18
+     ],
+     "model_lead": [
+      0.0,
+      0
+     ],
+     "trend_down": [
+      5.06,
+      7
+     ],
+     "trend_volume": [
+      3.23,
+      5
+     ]
+    },
+    "to": "trend_down",
+    "ts_pt": "2026-11-28 17:06:00 PT",
+    "why": "best at 2 straight checks"
    }
   ],
-  "last_check_ws": 1795910100,
-  "leader": "control",
+  "last_check_ws": 1795914600,
+  "leader": "trend_down",
   "scope": "6h",
   "scores": {
    "breakdown": [
-    0.0,
-    0
+    5.76,
+    2
    ],
    "control": [
-    4.07,
-    18
+    10.96,
+    17
    ],
    "model_lead": [
     0.0,
     0
    ],
    "trend_down": [
-    0.7,
-    3
+    5.06,
+    7
    ],
    "trend_volume": [
-    -7.14,
-    5
+    5.36,
+    4
    ]
   }
  },
@@ -8484,7 +8513,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "control",
+  "following": "trend_down",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -8735,7 +8764,18 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [],
+ "open": [
+  {
+   "shares": 5.97,
+   "side": "Up",
+   "tf": "5m",
+   "total_cost": 4.0922976900000005,
+   "trade_id": "W003912",
+   "ts_fill": 1795914771.5635965,
+   "variant": "control",
+   "window_start": 1795914600
+  }
+ ],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10136,22 +10176,6 @@
   }
  },
  "ptb": {
-  "1795906200": {
-   "p": 70.46988333333334,
-   "src": "own_spot_samples_60s"
-  },
-  "1795906500": {
-   "p": 70.46178333333334,
-   "src": "own_spot_samples_60s"
-  },
-  "1795906800": {
-   "p": 70.56821666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1795907100": {
-   "p": 70.51123333333334,
-   "src": "own_spot_samples_60s"
-  },
   "1795907400": {
    "p": 70.62021666666666,
    "src": "own_spot_samples_60s"
@@ -10235,10 +10259,26 @@
   "1795913400": {
    "p": 70.15886666666667,
    "src": "own_spot_samples_60s"
+  },
+  "1795913700": {
+   "p": 70.16461666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1795914000": {
+   "p": 70.18971666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1795914300": {
+   "p": 70.19571666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1795914600": {
+   "p": 70.16255000000001,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 3909,
+ "seq": 3912,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -10753,7 +10793,6 @@
    1795581300
   ],
   "auto_pick": [
-   1795734300,
    1795734600,
    1795734900,
    1795735800,
@@ -10832,7 +10871,8 @@
    1795905300,
    1795905600,
    1795905900,
-   1795906200
+   1795906200,
+   1795914000
   ],
   "bankroll_20": [
    1795570800,
@@ -10946,8 +10986,6 @@
    1795911600
   ],
   "control": [
-   1795763100,
-   1795763700,
    1795764000,
    1795764300,
    1795764900,
@@ -11025,7 +11063,9 @@
    1795905300,
    1795905600,
    1795905900,
-   1795906200
+   1795906200,
+   1795914000,
+   1795914600
   ],
   "crowd": [
    1795568700,
