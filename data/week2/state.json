@@ -8567,31 +8567,60 @@
     "to": "control",
     "ts_pt": "2026-11-29 05:01:00 PT",
     "why": "trend_volume no longer qualifies"
+   },
+   {
+    "from": "control",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      0.0,
+      0
+     ],
+     "control": [
+      -27.01,
+      9
+     ],
+     "model_lead": [
+      -2.94,
+      1
+     ],
+     "trend_down": [
+      -3.97,
+      7
+     ],
+     "trend_volume": [
+      1.07,
+      11
+     ]
+    },
+    "to": "trend_volume",
+    "ts_pt": "2026-11-29 05:31:01 PT",
+    "why": "control no longer qualifies"
    }
   ],
-  "last_check_ws": 1795957800,
-  "leader": "control",
-  "scope": "since_start",
+  "last_check_ws": 1795959000,
+  "leader": "trend_volume",
+  "scope": "6h",
   "scores": {
    "breakdown": [
-    18.2,
-    27
+    0.0,
+    0
    ],
    "control": [
-    109.03,
-    575
+    -27.01,
+    9
    ],
    "model_lead": [
-    -24.69,
-    115
+    -2.94,
+    1
    ],
    "trend_down": [
-    -17.71,
-    125
+    -3.97,
+    7
    ],
    "trend_volume": [
-    -18.06,
-    133
+    1.07,
+    11
    ]
   }
  },
@@ -8600,7 +8629,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "control",
+  "following": "trend_volume",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -8851,7 +8880,18 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [],
+ "open": [
+  {
+   "shares": 5.0,
+   "side": "Up",
+   "tf": "5m",
+   "total_cost": 3.5248649999999997,
+   "trade_id": "W003959",
+   "ts_fill": 1795959063.0930924,
+   "variant": "trend_volume",
+   "window_start": 1795959000
+  }
+ ],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10252,22 +10292,6 @@
   }
  },
  "ptb": {
-  "1795950600": {
-   "p": 69.65661666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1795950900": {
-   "p": 69.59355000000001,
-   "src": "own_spot_samples_60s"
-  },
-  "1795951200": {
-   "p": 69.77296666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1795951500": {
-   "p": 69.75343333333333,
-   "src": "own_spot_samples_60s"
-  },
   "1795951800": {
    "p": 69.883,
    "src": "own_spot_samples_60s"
@@ -10351,10 +10375,26 @@
   "1795957800": {
    "p": 70.54678333333332,
    "src": "own_spot_samples_60s"
+  },
+  "1795958100": {
+   "p": 70.53365000000001,
+   "src": "own_spot_samples_60s"
+  },
+  "1795958400": {
+   "p": 70.68346666666666,
+   "src": "own_spot_samples_60s"
+  },
+  "1795958700": {
+   "p": 71.5555,
+   "src": "own_spot_samples_60s"
+  },
+  "1795959000": {
+   "p": 71.5971,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 3957,
+ "seq": 3959,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -12031,8 +12071,6 @@
    1795947000
   ],
   "trend_volume": [
-   1795561500,
-   1795562100,
    1795565700,
    1795570800,
    1795571100,
@@ -12110,7 +12148,9 @@
    1795952700,
    1795953600,
    1795953900,
-   1795954200
+   1795954200,
+   1795958700,
+   1795959000
   ]
  }
 }
