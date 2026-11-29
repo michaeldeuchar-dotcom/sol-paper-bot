@@ -8509,31 +8509,60 @@
     "to": "control",
     "ts_pt": "2026-11-28 17:16:01 PT",
     "why": "best at 2 straight checks"
+   },
+   {
+    "from": "control",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      0.0,
+      0
+     ],
+     "control": [
+      -27.01,
+      9
+     ],
+     "model_lead": [
+      -2.94,
+      1
+     ],
+     "trend_down": [
+      -7.12,
+      8
+     ],
+     "trend_volume": [
+      1.49,
+      9
+     ]
+    },
+    "to": "trend_volume",
+    "ts_pt": "2026-11-29 03:51:00 PT",
+    "why": "control no longer qualifies"
    }
   ],
-  "last_check_ws": 1795951800,
-  "leader": "control",
-  "scope": "since_start",
+  "last_check_ws": 1795953000,
+  "leader": "trend_volume",
+  "scope": "6h",
   "scores": {
    "breakdown": [
-    18.2,
-    27
+    0.0,
+    0
    ],
    "control": [
-    103.84,
-    573
+    -27.01,
+    9
    ],
    "model_lead": [
-    -24.69,
-    115
+    -2.94,
+    1
    ],
    "trend_down": [
-    -17.71,
-    125
+    -7.12,
+    8
    ],
    "trend_volume": [
-    -22.95,
-    127
+    1.49,
+    9
    ]
   }
  },
@@ -8542,7 +8571,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "control",
+  "following": "trend_volume",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -8793,38 +8822,7 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [
-  {
-   "shares": 9.13,
-   "side": "Up",
-   "tf": "5m",
-   "total_cost": 4.99809981,
-   "trade_id": "W003948",
-   "ts_fill": 1795951875.626727,
-   "variant": "control",
-   "window_start": 1795951800
-  },
-  {
-   "shares": 9.13,
-   "side": "Up",
-   "tf": "5m",
-   "total_cost": 4.99809981,
-   "trade_id": "W003949",
-   "ts_fill": 1795951875.6273036,
-   "variant": "trend_volume",
-   "window_start": 1795951800
-  },
-  {
-   "shares": 5.48,
-   "side": "Up",
-   "tf": "5m",
-   "total_cost": 2.9999547600000005,
-   "trade_id": "W003950",
-   "ts_fill": 1795951875.6322057,
-   "variant": "auto_pick",
-   "window_start": 1795951800
-  }
- ],
+ "open": [],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10225,22 +10223,6 @@
   }
  },
  "ptb": {
-  "1795944600": {
-   "p": 69.74008333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1795944900": {
-   "p": 69.66778333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1795945200": {
-   "p": 69.58286666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1795945500": {
-   "p": 69.59465,
-   "src": "own_spot_samples_60s"
-  },
   "1795945800": {
    "p": 69.44028333333334,
    "src": "own_spot_samples_60s"
@@ -10324,10 +10306,26 @@
   "1795951800": {
    "p": 69.883,
    "src": "own_spot_samples_60s"
+  },
+  "1795952100": {
+   "p": 70.02,
+   "src": "coinbase_1m_typical t=1795952040"
+  },
+  "1795952400": {
+   "p": 70.4535,
+   "src": "own_spot_samples_60s"
+  },
+  "1795952700": {
+   "p": 70.34268333333333,
+   "src": "own_spot_samples_60s"
+  },
+  "1795953000": {
+   "p": 70.41028333333334,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 3950,
+ "seq": 3954,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -10842,7 +10840,6 @@
    1795581300
   ],
   "auto_pick": [
-   1795744500,
    1795748700,
    1795749000,
    1795749300,
@@ -10921,7 +10918,8 @@
    1795942200,
    1795951200,
    1795951500,
-   1795951800
+   1795951800,
+   1795952100
   ],
   "bankroll_20": [
    1795570800,
@@ -11035,7 +11033,6 @@
    1795911600
   ],
   "control": [
-   1795778100,
    1795779000,
    1795779300,
    1795779600,
@@ -11114,7 +11111,8 @@
    1795942200,
    1795951200,
    1795951500,
-   1795951800
+   1795951800,
+   1795952100
   ],
   "crowd": [
    1795568700,
@@ -12004,8 +12002,6 @@
    1795947000
   ],
   "trend_volume": [
-   1795559700,
-   1795560000,
    1795560300,
    1795560600,
    1795560900,
@@ -12083,7 +12079,9 @@
    1795943100,
    1795947600,
    1795951200,
-   1795951800
+   1795951800,
+   1795952100,
+   1795952700
   ]
  }
 }
