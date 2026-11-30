@@ -544,3 +544,507 @@ ts_pt,variant,timeframe,window_start,secs_left,action,reason,side,est_prob,model
 2026-11-30 02:38:01 PT,breakdown,5m,1796034900,118.9,skip,no_breakout,,,0.6404,0.8950,,,0.00,0.00,71.4845,71.4616,Price is inside its 30-min range ($71.22-$71.77); no breakout.
 2026-11-30 02:38:01 PT,auto_pick,5m,1796034900,118.9,skip,hour_filter,,,0.6404,,,,0.00,0.00,71.4845,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
 2026-11-30 02:38:01 PT,bankroll_20,5m,1796034900,118.9,skip,hour_filter,,,0.6404,,,,0.00,0.00,71.4845,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:38:09 PT,sum_arb_15m,15m,1796034600,410.9,skip,no_arb,,,0.5426,,0.6400,,0.00,0.00,71.4945,71.4810,Up 64.0c + Down 37.0c + fees = 104.24c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:09 PT,sum_arb_1h,1h,1796032800,1310.9,skip,no_arb,,,0.9200,,0.9600,,0.00,0.00,71.4945,71.1720,Up 96.0c + Down 5.0c + fees = 101.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:09 PT,sum_arb_5m,5m,1796034900,110.9,skip,no_arb,,,0.7051,,0.9500,,0.00,0.00,71.4945,71.4616,Up 95.0c + Down 6.0c + fees = 101.73c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:17 PT,down_ride_15m,15m,1796034600,402.9,skip,side_not_allowed,Up,0.6303,0.5756,0.6850,,,0.00,0.00,71.5045,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:38:21 PT,max_profit,15m,1796034600,398.9,skip,no_signal,,,0.5919,,,,0.00,0.00,71.5095,71.4810,No source strategy has a clear entry in this 15m window (399s left). Cash $13.05.
+2026-11-30 02:38:21 PT,control,5m,1796034900,98.9,skip,hour_filter,,,0.8029,,,,0.00,0.00,71.5095,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:38:21 PT,trend_volume,5m,1796034900,98.9,skip,choppy,,,0.8029,0.9800,,,0.00,0.00,71.5095,71.4616,"Choppy: price went back and forth (straightness 0.07, need 0.15)."
+2026-11-30 02:38:21 PT,trend_down,5m,1796034900,98.9,skip,hour_filter,,,0.8029,,,,0.00,0.00,71.5095,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:38:21 PT,breakdown,5m,1796034900,98.9,skip,no_breakout,,,0.8029,0.9800,,,0.00,0.00,71.5095,71.4616,Price is inside its 30-min range ($71.22-$71.77); no breakout.
+2026-11-30 02:38:21 PT,auto_pick,5m,1796034900,98.9,skip,hour_filter,,,0.8029,,,,0.00,0.00,71.5095,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:38:21 PT,bankroll_20,5m,1796034900,98.9,skip,hour_filter,,,0.8029,,,,0.00,0.00,71.5095,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:38:29 PT,sum_arb_15m,15m,1796034600,390.9,skip,no_arb,,,0.6104,,0.8100,,0.00,0.00,71.5150,71.4810,Up 81.0c + Down 20.0c + fees = 103.20c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:29 PT,sum_arb_1h,1h,1796032800,1290.9,skip,no_arb,,,0.9367,,0.9800,,0.00,0.00,71.5150,71.1720,Up 98.0c + Down 5.0c + fees = 103.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:29 PT,sum_arb_5m,5m,1796034900,90.9,skip,no_book,,,0.8417,,,,0.00,0.00,71.5150,71.4616,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:38:37 PT,down_ride_15m,15m,1796034600,382.9,skip,side_not_allowed,Up,0.7260,0.7270,0.7250,,,0.00,0.00,71.5535,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:38:41 PT,max_profit,15m,1796034600,378.9,skip,no_signal,,,0.7140,,,,0.00,0.00,71.5485,71.4810,No source strategy has a clear entry in this 15m window (379s left). Cash $13.05.
+2026-11-30 02:38:41 PT,control,5m,1796034900,78.9,skip,hour_filter,,,0.9630,,,,0.00,0.00,71.5485,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:38:41 PT,auto_pick,5m,1796034900,78.9,skip,hour_filter,,,0.9630,,,,0.00,0.00,71.5485,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:38:41 PT,bankroll_20,5m,1796034900,78.9,skip,hour_filter,,,0.9630,,,,0.00,0.00,71.5485,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:38:49 PT,sum_arb_15m,15m,1796034600,370.9,skip,no_arb,,,0.7482,,0.7900,,0.00,0.00,71.5600,71.4810,Up 79.0c + Down 22.0c + fees = 103.36c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:49 PT,sum_arb_1h,1h,1796032800,1270.9,skip,no_arb,,,0.9591,,0.9700,,0.00,0.00,71.5600,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:38:49 PT,sum_arb_5m,5m,1796034900,70.9,skip,no_book,,,0.9851,,,,0.00,0.00,71.5600,71.4616,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:38:57 PT,down_ride_15m,15m,1796034600,362.9,skip,side_not_allowed,Up,0.7383,0.7466,0.7300,,,0.00,0.00,71.5585,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:39:01 PT,max_profit,15m,1796034600,358.9,skip,no_signal,,,0.7239,,,,0.00,0.00,71.5500,71.4810,No source strategy has a clear entry in this 15m window (359s left). Cash $13.05.
+2026-11-30 02:39:01 PT,control,5m,1796034900,58.9,skip,hour_filter,,,0.9871,,,,0.00,0.00,71.5500,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:39:01 PT,auto_pick,5m,1796034900,58.9,skip,hour_filter,,,0.9871,,,,0.00,0.00,71.5500,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:39:01 PT,bankroll_20,5m,1796034900,58.9,skip,hour_filter,,,0.9871,,,,0.00,0.00,71.5500,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:39:09 PT,sum_arb_15m,15m,1796034600,350.9,skip,no_arb,,,0.7071,,0.7700,,0.00,0.00,71.5435,71.4810,Up 77.0c + Down 25.0c + fees = 104.55c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:09 PT,sum_arb_1h,1h,1796032800,1250.9,skip,no_arb,,,0.9535,,0.9700,,0.00,0.00,71.5435,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:09 PT,sum_arb_5m,5m,1796034900,50.9,skip,no_book,,,0.9886,,,,0.00,0.00,71.5435,71.4616,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:39:17 PT,down_ride_15m,15m,1796034600,342.9,skip,side_not_allowed,Up,0.7094,0.6988,0.7200,,,0.00,0.00,71.5400,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:39:21 PT,max_profit,15m,1796034600,338.9,skip,no_signal,,,0.6843,,,,0.00,0.00,71.5350,71.4810,No source strategy has a clear entry in this 15m window (339s left). Cash $13.05.
+2026-11-30 02:39:21 PT,control,5m,1796034900,38.9,skip,hour_filter,,,0.9908,,,,0.00,0.00,71.5350,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:39:21 PT,auto_pick,5m,1796034900,38.9,skip,hour_filter,,,0.9908,,,,0.00,0.00,71.5350,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:39:21 PT,bankroll_20,5m,1796034900,38.9,skip,hour_filter,,,0.9908,,,,0.00,0.00,71.5350,71.4616,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:39:29 PT,sum_arb_15m,15m,1796034600,330.9,skip,no_arb,,,0.7251,,0.8100,,0.00,0.00,71.5475,71.4810,Up 81.0c + Down 21.0c + fees = 104.24c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:29 PT,sum_arb_1h,1h,1796032800,1230.9,skip,no_arb,,,0.9566,,0.9800,,0.00,0.00,71.5475,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:29 PT,sum_arb_5m,5m,1796034900,30.9,skip,no_book,,,0.9969,,,,0.00,0.00,71.5475,71.4616,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:39:37 PT,down_ride_15m,15m,1796034600,322.9,skip,side_not_allowed,Up,0.7351,0.7201,0.7500,,,0.00,0.00,71.5450,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:39:41 PT,max_profit,15m,1796034600,318.9,skip,no_signal,,,0.7215,,,,0.00,0.00,71.5450,71.4810,No source strategy has a clear entry in this 15m window (319s left). Cash $13.05.
+2026-11-30 02:39:49 PT,sum_arb_15m,15m,1796034600,310.9,skip,no_arb,,,0.7084,,0.7200,,0.00,0.00,71.5400,71.4810,Up 72.0c + Down 30.0c + fees = 104.88c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:49 PT,sum_arb_1h,1h,1796032800,1210.9,skip,no_arb,,,0.9547,,0.9700,,0.00,0.00,71.5400,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:39:49 PT,sum_arb_5m,5m,1796034900,10.9,skip,no_book,,,0.9976,,,,0.00,0.00,71.5400,71.4616,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:39:57 PT,down_ride_15m,15m,1796034600,302.9,skip,side_not_allowed,Up,0.7155,0.7110,0.7200,,,0.00,0.00,71.5400,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:40:01 PT,max_profit,15m,1796034600,298.9,skip,no_signal,,,0.6960,,,,0.00,0.00,71.5350,71.4810,No source strategy has a clear entry in this 15m window (299s left). Cash $13.05.
+2026-11-30 02:40:09 PT,sum_arb_15m,15m,1796034600,290.9,skip,no_arb,,,0.6816,,0.7700,,0.00,0.00,71.5300,71.4810,Up 77.0c + Down 26.0c + fees = 105.59c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:09 PT,sum_arb_1h,1h,1796032800,1190.9,skip,no_arb,,,0.9516,,0.9700,,0.00,0.00,71.5300,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:09 PT,sum_arb_5m,5m,1796035200,290.9,skip,no_arb,,,0.4523,,0.4900,,0.00,0.00,71.5300,71.5425,Up 49.0c + Down 52.0c + fees = 104.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:17 PT,down_ride_15m,15m,1796034600,282.8,skip,side_not_allowed,Up,0.7311,0.7172,0.7450,,,0.00,0.00,71.5400,71.4810,This variant only bets Down; the signal says Up.
+2026-11-30 02:40:21 PT,max_profit,15m,1796034600,278.8,skip,no_signal,,,0.7019,,,,0.00,0.00,71.5350,71.4810,No source strategy has a clear entry in this 15m window (279s left). Cash $13.05.
+2026-11-30 02:40:29 PT,sum_arb_15m,15m,1796034600,270.8,skip,no_arb,,,0.6962,,0.5400,,0.00,0.00,71.5325,71.4810,Up 54.0c + Down 47.0c + fees = 104.48c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:29 PT,sum_arb_1h,1h,1796032800,1170.8,skip,no_arb,,,0.9534,,0.9600,,0.00,0.00,71.5325,71.1720,Up 96.0c + Down 5.0c + fees = 101.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:29 PT,sum_arb_5m,5m,1796035200,270.8,skip,no_arb,,,0.4605,,0.2600,,0.00,0.00,71.5325,71.5425,Up 26.0c + Down 75.0c + fees = 103.66c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:41 PT,max_profit,15m,1796034600,258.8,skip,no_signal,,,0.6454,,,,0.00,0.00,71.5175,71.4810,No source strategy has a clear entry in this 15m window (259s left). Cash $13.05.
+2026-11-30 02:40:49 PT,sum_arb_15m,15m,1796034600,250.8,skip,no_arb,,,0.6763,,0.5800,,0.00,0.00,71.5250,71.4810,Up 58.0c + Down 43.0c + fees = 104.42c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:49 PT,sum_arb_1h,1h,1796032800,1150.8,skip,no_arb,,,0.9513,,0.9700,,0.00,0.00,71.5250,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:40:49 PT,sum_arb_5m,5m,1796035200,250.8,skip,no_arb,,,0.4281,,0.3000,,0.00,0.00,71.5250,71.5425,Up 30.0c + Down 73.0c + fees = 105.85c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:01 PT,max_profit,15m,1796034600,238.8,skip,no_signal,,,0.5908,,,,0.00,0.00,71.5025,71.4810,No source strategy has a clear entry in this 15m window (239s left). Cash $13.05.
+2026-11-30 02:41:01 PT,control,5m,1796035200,238.8,skip,hour_filter,,,0.3349,,,,0.00,0.00,71.5025,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:41:01 PT,model_lead,5m,1796035200,238.8,skip,edge_small,Down,0.6651,0.3349,0.3350,0.6700,-0.0204,0.00,0.00,71.5025,71.5425,Down at 67c: my estimate 67% beats price+fee by only -2.0c (need 4c).
+2026-11-30 02:41:01 PT,trend_volume,5m,1796035200,238.8,skip,choppy,,,0.3349,0.3350,,,0.00,0.00,71.5025,71.5425,"Choppy: price went back and forth (straightness 0.05, need 0.15)."
+2026-11-30 02:41:01 PT,trend_down,5m,1796035200,238.8,skip,hour_filter,,,0.3349,,,,0.00,0.00,71.5025,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:41:01 PT,breakdown,5m,1796035200,238.8,skip,no_breakout,,,0.3349,0.3350,,,0.00,0.00,71.5025,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:41:01 PT,auto_pick,5m,1796035200,238.8,skip,hour_filter,,,0.3349,,,,0.00,0.00,71.5025,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:41:01 PT,bankroll_20,5m,1796035200,238.8,skip,hour_filter,,,0.3349,,,,0.00,0.00,71.5025,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:41:09 PT,sum_arb_15m,15m,1796034600,230.8,skip,no_arb,,,0.5498,,0.5600,,0.00,0.00,71.4925,71.4810,Up 56.0c + Down 46.0c + fees = 105.46c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:09 PT,sum_arb_1h,1h,1796032800,1130.8,skip,no_arb,,,0.9357,,0.9700,,0.00,0.00,71.4925,71.1720,Up 97.0c + Down 5.0c + fees = 102.54c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:09 PT,sum_arb_5m,5m,1796035200,230.8,skip,no_arb,,,0.2935,,0.2600,,0.00,0.00,71.4925,71.5425,Up 26.0c + Down 77.0c + fees = 105.59c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:21 PT,max_profit,15m,1796034600,218.8,skip,no_signal,,,0.6483,,,,0.00,0.00,71.5150,71.4810,No source strategy has a clear entry in this 15m window (219s left). Cash $13.05.
+2026-11-30 02:41:21 PT,control,5m,1796035200,218.8,skip,hour_filter,,,0.3793,,,,0.00,0.00,71.5150,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:41:21 PT,model_lead,5m,1796035200,218.8,skip,lead_small,Down,0.6278,0.3793,0.3650,,,0.00,0.00,71.5150,71.5425,Lead gate: SOL is $+0.027 past the price to beat our way (Down); need at least $0.036 (0.05% of price).
+2026-11-30 02:41:21 PT,trend_volume,5m,1796035200,218.8,skip,choppy,,,0.3793,0.3650,,,0.00,0.00,71.5150,71.5425,"Choppy: price went back and forth (straightness 0.03, need 0.15)."
+2026-11-30 02:41:21 PT,trend_down,5m,1796035200,218.8,skip,hour_filter,,,0.3793,,,,0.00,0.00,71.5150,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:41:21 PT,breakdown,5m,1796035200,218.8,skip,no_breakout,,,0.3793,0.3650,,,0.00,0.00,71.5150,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:41:21 PT,auto_pick,5m,1796035200,218.8,skip,hour_filter,,,0.3793,,,,0.00,0.00,71.5150,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:41:21 PT,bankroll_20,5m,1796035200,218.8,skip,hour_filter,,,0.3793,,,,0.00,0.00,71.5150,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:41:29 PT,sum_arb_15m,15m,1796034600,210.8,skip,no_arb,,,0.6925,,0.8400,,0.00,0.00,71.5250,71.4810,Up 84.0c + Down 17.0c + fees = 102.93c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:29 PT,sum_arb_1h,1h,1796032800,1110.8,skip,no_arb,,,0.9543,,0.9800,,0.00,0.00,71.5250,71.1720,Up 98.0c + Down 5.0c + fees = 103.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:29 PT,sum_arb_5m,5m,1796035200,210.8,skip,no_arb,,,0.4210,,0.5400,,0.00,0.00,71.5250,71.5425,Up 54.0c + Down 48.0c + fees = 105.49c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:41 PT,max_profit,15m,1796034600,198.8,skip,no_signal,,,0.7854,,,,0.00,0.00,71.5480,71.4810,No source strategy has a clear entry in this 15m window (199s left). Cash $13.05.
+2026-11-30 02:41:41 PT,control,5m,1796035200,198.8,skip,hour_filter,,,0.5261,,,,0.00,0.00,71.5480,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:41:41 PT,model_lead,5m,1796035200,198.8,skip,lead_small,Up,0.5231,0.5261,0.5200,,,0.00,0.00,71.5480,71.5425,Lead gate: SOL is $+0.006 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:41:41 PT,trend_volume,5m,1796035200,198.8,skip,choppy,,,0.5261,0.5200,,,0.00,0.00,71.5480,71.5425,"Choppy: price went back and forth (straightness 0.03, need 0.15)."
+2026-11-30 02:41:41 PT,trend_down,5m,1796035200,198.8,skip,hour_filter,,,0.5261,,,,0.00,0.00,71.5480,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:41:41 PT,breakdown,5m,1796035200,198.8,skip,no_breakout,,,0.5261,0.5200,,,0.00,0.00,71.5480,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:41:41 PT,auto_pick,5m,1796035200,198.8,skip,hour_filter,,,0.5261,,,,0.00,0.00,71.5480,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:41:41 PT,bankroll_20,5m,1796035200,198.8,skip,hour_filter,,,0.5261,,,,0.00,0.00,71.5480,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:41:49 PT,sum_arb_15m,15m,1796034600,190.8,skip,no_arb,,,0.7907,,0.8500,,0.00,0.00,71.5480,71.4810,Up 85.0c + Down 18.0c + fees = 104.93c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:49 PT,sum_arb_1h,1h,1796032800,1090.8,skip,no_arb,,,0.9652,,0.9800,,0.00,0.00,71.5480,71.1720,Up 98.0c + Down 5.0c + fees = 103.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:41:49 PT,sum_arb_5m,5m,1796035200,190.8,skip,no_arb,,,0.5267,,0.5000,,0.00,0.00,71.5480,71.5425,Up 50.0c + Down 52.0c + fees = 105.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:01 PT,max_profit,15m,1796034600,178.8,skip,no_signal,,,0.7903,,,,0.00,0.00,71.5455,71.4810,No source strategy has a clear entry in this 15m window (179s left). Cash $13.05.
+2026-11-30 02:42:01 PT,control,5m,1796035200,178.8,skip,hour_filter,,,0.5152,,,,0.00,0.00,71.5455,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:42:01 PT,model_lead,5m,1796035200,178.8,skip,timing,,,0.5152,0.4250,,,0.00,0.00,71.5455,71.5425,Only bets with 180-240s left; 179s left now.
+2026-11-30 02:42:01 PT,trend_volume,5m,1796035200,178.8,skip,choppy,,,0.5152,0.4250,,,0.00,0.00,71.5455,71.5425,"Choppy: price went back and forth (straightness 0.03, need 0.15)."
+2026-11-30 02:42:01 PT,trend_down,5m,1796035200,178.8,skip,hour_filter,,,0.5152,,,,0.00,0.00,71.5455,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:42:01 PT,breakdown,5m,1796035200,178.8,skip,no_breakout,,,0.5152,0.4250,,,0.00,0.00,71.5455,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:42:01 PT,auto_pick,5m,1796035200,178.8,skip,hour_filter,,,0.5152,,,,0.00,0.00,71.5455,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:42:01 PT,bankroll_20,5m,1796035200,178.8,skip,hour_filter,,,0.5152,,,,0.00,0.00,71.5455,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:42:09 PT,sum_arb_15m,15m,1796034600,170.8,skip,no_arb,,,0.7853,,0.7700,,0.00,0.00,71.5425,71.4810,Up 77.0c + Down 25.0c + fees = 104.55c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:09 PT,sum_arb_1h,1h,1796032800,1070.8,skip,no_arb,,,0.9645,,0.9800,,0.00,0.00,71.5425,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:09 PT,sum_arb_5m,5m,1796035200,170.8,skip,no_arb,,,0.5003,,0.3400,,0.00,0.00,71.5425,71.5425,Up 34.0c + Down 68.0c + fees = 105.09c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:21 PT,max_profit,15m,1796034600,158.8,skip,no_signal,,,0.7214,,,,0.00,0.00,71.5250,71.4810,No source strategy has a clear entry in this 15m window (159s left). Cash $13.05.
+2026-11-30 02:42:21 PT,control,5m,1796035200,158.8,skip,hour_filter,,,0.4080,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:42:21 PT,trend_volume,5m,1796035200,158.8,skip,choppy,,,0.4080,0.3100,,,0.00,0.00,71.5250,71.5425,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:42:21 PT,trend_down,5m,1796035200,158.8,skip,hour_filter,,,0.4080,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:42:21 PT,breakdown,5m,1796035200,158.8,skip,no_breakout,,,0.4080,0.3100,,,0.00,0.00,71.5250,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:42:21 PT,auto_pick,5m,1796035200,158.8,skip,hour_filter,,,0.4080,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:42:21 PT,bankroll_20,5m,1796035200,158.8,skip,hour_filter,,,0.4080,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:42:29 PT,sum_arb_15m,15m,1796034600,150.8,skip,no_arb,,,0.7204,,0.8000,,0.00,0.00,71.5235,71.4810,Up 80.0c + Down 22.0c + fees = 104.32c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:29 PT,sum_arb_1h,1h,1796032800,1050.8,skip,no_arb,,,0.9574,,0.9700,,0.00,0.00,71.5235,71.1720,Up 97.0c + Down 4.0c + fees = 101.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:29 PT,sum_arb_5m,5m,1796035200,150.8,skip,no_arb,,,0.3973,,0.3400,,0.00,0.00,71.5235,71.5425,Up 34.0c + Down 68.0c + fees = 105.09c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:41 PT,max_profit,15m,1796034600,138.8,skip,no_signal,,,0.7371,,,,0.00,0.00,71.5250,71.4810,No source strategy has a clear entry in this 15m window (139s left). Cash $13.05.
+2026-11-30 02:42:41 PT,control,5m,1796035200,138.8,skip,hour_filter,,,0.4007,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:42:41 PT,trend_volume,5m,1796035200,138.8,skip,choppy,,,0.4007,0.3350,,,0.00,0.00,71.5250,71.5425,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:42:41 PT,trend_down,5m,1796035200,138.8,skip,hour_filter,,,0.4007,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:42:41 PT,breakdown,5m,1796035200,138.8,skip,no_breakout,,,0.4007,0.3350,,,0.00,0.00,71.5250,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:42:41 PT,auto_pick,5m,1796035200,138.8,skip,hour_filter,,,0.4007,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:42:41 PT,bankroll_20,5m,1796035200,138.8,skip,hour_filter,,,0.4007,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:42:49 PT,sum_arb_15m,15m,1796034600,130.8,skip,no_arb,,,0.7677,,0.8300,,0.00,0.00,71.5300,71.4810,Up 83.0c + Down 18.0c + fees = 103.02c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:49 PT,sum_arb_1h,1h,1796032800,1030.8,skip,no_arb,,,0.9616,,0.9800,,0.00,0.00,71.5300,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:42:49 PT,sum_arb_5m,5m,1796035200,130.8,skip,no_arb,,,0.4263,,0.3400,,0.00,0.00,71.5300,71.5425,Up 34.0c + Down 67.0c + fees = 104.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:01 PT,max_profit,15m,1796034600,118.8,skip,no_signal,,,0.7566,,,,0.00,0.00,71.5250,71.4810,No source strategy has a clear entry in this 15m window (119s left). Cash $13.05.
+2026-11-30 02:43:01 PT,control,5m,1796035200,118.8,skip,hour_filter,,,0.3914,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:43:01 PT,trend_volume,5m,1796035200,118.8,skip,choppy,,,0.3914,0.2200,,,0.00,0.00,71.5250,71.5425,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:43:01 PT,trend_down,5m,1796035200,118.8,skip,hour_filter,,,0.3914,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:43:01 PT,breakdown,5m,1796035200,118.8,skip,no_breakout,,,0.3914,0.2200,,,0.00,0.00,71.5250,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:43:01 PT,auto_pick,5m,1796035200,118.8,skip,hour_filter,,,0.3914,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:43:01 PT,bankroll_20,5m,1796035200,118.8,skip,hour_filter,,,0.3914,,,,0.00,0.00,71.5250,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:43:09 PT,sum_arb_15m,15m,1796034600,110.8,skip,no_arb,,,0.7291,,0.9000,,0.00,0.00,71.5180,71.4810,Up 90.0c + Down 13.0c + fees = 104.42c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:09 PT,sum_arb_1h,1h,1796032800,1010.8,skip,no_arb,,,0.9580,,0.9800,,0.00,0.00,71.5180,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:09 PT,sum_arb_5m,5m,1796035200,110.8,skip,no_arb,,,0.3435,,0.3400,,0.00,0.00,71.5180,71.5425,Up 34.0c + Down 67.0c + fees = 104.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:21 PT,max_profit,15m,1796034600,98.8,skip,no_signal,,,0.7947,,,,0.00,0.00,71.5275,71.4810,No source strategy has a clear entry in this 15m window (99s left). Cash $13.05.
+2026-11-30 02:43:21 PT,control,5m,1796035200,98.8,skip,hour_filter,,,0.3957,,,,0.00,0.00,71.5275,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:43:21 PT,trend_volume,5m,1796035200,98.8,skip,choppy,,,0.3957,0.5200,,,0.00,0.00,71.5275,71.5425,"Choppy: price went back and forth (straightness 0.07, need 0.15)."
+2026-11-30 02:43:21 PT,trend_down,5m,1796035200,98.8,skip,hour_filter,,,0.3957,,,,0.00,0.00,71.5275,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:43:21 PT,breakdown,5m,1796035200,98.8,skip,no_breakout,,,0.3957,0.5200,,,0.00,0.00,71.5275,71.5425,Price is inside its 30-min range ($71.28-$71.77); no breakout.
+2026-11-30 02:43:21 PT,auto_pick,5m,1796035200,98.8,skip,hour_filter,,,0.3957,,,,0.00,0.00,71.5275,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:43:21 PT,bankroll_20,5m,1796035200,98.8,skip,hour_filter,,,0.3957,,,,0.00,0.00,71.5275,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:43:29 PT,sum_arb_15m,15m,1796034600,90.8,skip,no_arb,,,0.8073,,0.9900,,0.00,0.00,71.5275,71.4810,Up 99.0c + Down 4.0c + fees = 103.34c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:29 PT,sum_arb_1h,1h,1796032800,990.8,skip,no_arb,,,0.9635,,0.9800,,0.00,0.00,71.5275,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:29 PT,sum_arb_5m,5m,1796035200,90.8,skip,no_arb,,,0.3902,,0.5700,,0.00,0.00,71.5275,71.5425,Up 57.0c + Down 45.0c + fees = 105.45c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:41 PT,max_profit,15m,1796034600,78.8,skip,no_signal,,,0.8541,,,,0.00,0.00,71.5325,71.4810,No source strategy has a clear entry in this 15m window (79s left). Cash $13.05.
+2026-11-30 02:43:41 PT,control,5m,1796035200,78.8,skip,hour_filter,,,0.4193,,,,0.00,0.00,71.5325,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:43:41 PT,auto_pick,5m,1796035200,78.8,skip,hour_filter,,,0.4193,,,,0.00,0.00,71.5325,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:43:41 PT,bankroll_20,5m,1796035200,78.8,skip,hour_filter,,,0.4193,,,,0.00,0.00,71.5325,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:43:49 PT,sum_arb_15m,15m,1796034600,70.8,skip,no_arb,,,0.8828,,0.9900,,0.00,0.00,71.5350,71.4810,Up 99.0c + Down 3.0c + fees = 102.27c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:49 PT,sum_arb_1h,1h,1796032800,970.8,skip,no_arb,,,0.9678,,0.9800,,0.00,0.00,71.5350,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:43:49 PT,sum_arb_5m,5m,1796035200,70.8,skip,no_arb,,,0.4349,,0.3600,,0.00,0.00,71.5350,71.5425,Up 36.0c + Down 66.0c + fees = 105.18c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:01 PT,max_profit,15m,1796034600,58.8,skip,no_signal,,,0.9130,,,,0.00,0.00,71.5350,71.4810,No source strategy has a clear entry in this 15m window (59s left). Cash $13.05.
+2026-11-30 02:44:01 PT,control,5m,1796035200,58.8,skip,hour_filter,,,0.4256,,,,0.00,0.00,71.5350,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:44:01 PT,auto_pick,5m,1796035200,58.8,skip,hour_filter,,,0.4256,,,,0.00,0.00,71.5350,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:44:01 PT,bankroll_20,5m,1796035200,58.8,skip,hour_filter,,,0.4256,,,,0.00,0.00,71.5350,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:44:09 PT,sum_arb_15m,15m,1796034600,50.8,skip,no_book,,,0.9150,,,,0.00,0.00,71.5300,71.4810,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:44:09 PT,sum_arb_1h,1h,1796032800,950.8,skip,no_arb,,,0.9674,,0.9800,,0.00,0.00,71.5300,71.1720,Up 98.0c + Down 4.0c + fees = 102.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:09 PT,sum_arb_5m,5m,1796035200,50.8,skip,no_arb,,,0.3718,,0.0700,,0.00,0.00,71.5300,71.5425,Up 7.0c + Down 97.0c + fees = 104.66c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:21 PT,max_profit,15m,1796034600,38.8,skip,no_signal,,,0.9366,,,,0.00,0.00,71.5300,71.4810,No source strategy has a clear entry in this 15m window (39s left). Cash $13.05.
+2026-11-30 02:44:21 PT,control,5m,1796035200,38.8,skip,hour_filter,,,0.3514,,,,0.00,0.00,71.5300,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:44:21 PT,auto_pick,5m,1796035200,38.8,skip,hour_filter,,,0.3514,,,,0.00,0.00,71.5300,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:44:21 PT,bankroll_20,5m,1796035200,38.8,skip,hour_filter,,,0.3514,,,,0.00,0.00,71.5300,71.5425,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:44:29 PT,sum_arb_15m,15m,1796034600,30.8,skip,no_book,,,0.9677,,,,0.00,0.00,71.5425,71.4810,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:44:29 PT,sum_arb_1h,1h,1796032800,930.8,skip,no_arb,,,0.9731,,0.9830,,0.00,0.00,71.5425,71.1720,Up 98.3c + Down 3.0c + fees = 101.62c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:29 PT,sum_arb_5m,5m,1796035200,30.8,skip,no_arb,,,0.4329,,0.7500,,0.00,0.00,71.5425,71.5425,Up 75.0c + Down 29.0c + fees = 106.75c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:41 PT,max_profit,15m,1796034600,18.8,skip,no_signal,,,0.9838,,,,0.00,0.00,71.5580,71.4810,No source strategy has a clear entry in this 15m window (19s left). Cash $13.05.
+2026-11-30 02:44:49 PT,sum_arb_15m,15m,1796034600,10.7,skip,no_book,,,0.9833,,,,0.00,0.00,71.5530,71.4810,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:44:49 PT,sum_arb_1h,1h,1796032800,910.7,skip,no_arb,,,0.9775,,0.9830,,0.00,0.00,71.5530,71.1720,Up 98.3c + Down 2.9c + fees = 101.51c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:44:49 PT,sum_arb_5m,5m,1796035200,10.7,skip,no_arb,,,0.4942,,0.9900,,0.00,0.00,71.5530,71.5425,Up 99.0c + Down 3.0c + fees = 102.27c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:09 PT,sum_arb_15m,15m,1796035500,890.7,skip,no_arb,,,0.5101,,0.4700,,0.00,0.00,71.5465,71.5418,Up 47.0c + Down 54.0c + fees = 104.48c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:09 PT,sum_arb_1h,1h,1796032800,890.7,skip,no_arb,,,0.9769,,0.9820,,0.00,0.00,71.5465,71.1720,Up 98.2c + Down 2.9c + fees = 101.42c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:09 PT,sum_arb_5m,5m,1796035500,290.7,skip,no_arb,,,0.5181,,0.5100,,0.00,0.00,71.5465,71.5418,Up 51.0c + Down 51.0c + fees = 105.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:29 PT,sum_arb_15m,15m,1796035500,870.7,skip,no_arb,,,0.4995,,0.5500,,0.00,0.00,71.5415,71.5418,Up 55.0c + Down 47.0c + fees = 105.48c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:29 PT,sum_arb_1h,1h,1796032800,870.7,skip,no_arb,,,0.9767,,0.9860,,0.00,0.00,71.5415,71.1720,Up 98.6c + Down 2.9c + fees = 101.79c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:29 PT,sum_arb_5m,5m,1796035500,270.7,skip,no_arb,,,0.4990,,0.6400,,0.00,0.00,71.5415,71.5418,Up 64.0c + Down 39.0c + fees = 106.28c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:49 PT,sum_arb_15m,15m,1796035500,850.7,skip,no_arb,,,0.5234,,0.6200,,0.00,0.00,71.5525,71.5418,Up 62.0c + Down 40.0c + fees = 105.33c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:49 PT,sum_arb_1h,1h,1796032800,850.7,skip,no_arb,,,0.9809,,0.9900,,0.00,0.00,71.5525,71.1720,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:45:49 PT,sum_arb_5m,5m,1796035500,250.7,skip,no_arb,,,0.5442,,0.7600,,0.00,0.00,71.5525,71.5418,Up 76.0c + Down 26.0c + fees = 104.62c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:01 PT,control,5m,1796035500,238.7,skip,hour_filter,,,0.6077,,,,0.00,0.00,71.5675,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:46:01 PT,model_lead,5m,1796035500,238.7,skip,lead_small,Up,0.6339,0.6077,0.6600,,,0.00,0.00,71.5675,71.5418,Lead gate: SOL is $+0.026 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:46:01 PT,trend_volume,5m,1796035500,238.7,skip,choppy,,,0.6077,0.6600,,,0.00,0.00,71.5675,71.5418,"Choppy: price went back and forth (straightness 0.09, need 0.15)."
+2026-11-30 02:46:01 PT,trend_down,5m,1796035500,238.7,skip,hour_filter,,,0.6077,,,,0.00,0.00,71.5675,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:46:01 PT,breakdown,5m,1796035500,238.7,skip,no_breakout,,,0.6077,0.6600,,,0.00,0.00,71.5675,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:46:01 PT,max_profit,5m,1796035500,238.7,skip,no_signal,,,0.6077,,,,0.00,0.00,71.5675,71.5418,No source strategy has a clear entry in this 5m window (239s left). Cash $13.05.
+2026-11-30 02:46:01 PT,auto_pick,5m,1796035500,238.7,skip,hour_filter,,,0.6077,,,,0.00,0.00,71.5675,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:46:01 PT,bankroll_20,5m,1796035500,238.7,skip,hour_filter,,,0.6077,,,,0.00,0.00,71.5675,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:46:09 PT,sum_arb_15m,15m,1796035500,830.7,skip,no_arb,,,0.5456,,0.5700,,0.00,0.00,71.5625,71.5418,Up 57.0c + Down 45.0c + fees = 105.45c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:09 PT,sum_arb_1h,1h,1796032800,830.7,skip,no_arb,,,0.9844,,0.9870,,0.00,0.00,71.5625,71.1720,Up 98.7c + Down 2.0c + fees = 100.93c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:09 PT,sum_arb_5m,5m,1796035500,230.7,skip,no_arb,,,0.5888,,0.6900,,0.00,0.00,71.5625,71.5418,Up 69.0c + Down 34.0c + fees = 106.07c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:21 PT,control,5m,1796035500,218.7,skip,hour_filter,,,0.6567,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:46:21 PT,model_lead,5m,1796035500,218.7,skip,lead_small,Up,0.7159,0.6567,0.7750,,,0.00,0.00,71.5775,71.5418,Lead gate: SOL is $+0.036 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:46:21 PT,trend_volume,5m,1796035500,218.7,skip,choppy,,,0.6567,0.7750,,,0.00,0.00,71.5775,71.5418,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:46:21 PT,trend_down,5m,1796035500,218.7,skip,hour_filter,,,0.6567,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:46:21 PT,breakdown,5m,1796035500,218.7,skip,no_breakout,,,0.6567,0.7750,,,0.00,0.00,71.5775,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:46:21 PT,max_profit,5m,1796035500,218.7,skip,no_signal,,,0.6567,,,,0.00,0.00,71.5775,71.5418,No source strategy has a clear entry in this 5m window (219s left). Cash $13.05.
+2026-11-30 02:46:21 PT,auto_pick,5m,1796035500,218.7,skip,hour_filter,,,0.6567,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:46:21 PT,bankroll_20,5m,1796035500,218.7,skip,hour_filter,,,0.6567,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:46:29 PT,sum_arb_15m,15m,1796035500,810.7,skip,no_arb,,,0.5858,,0.6300,,0.00,0.00,71.5800,71.5418,Up 63.0c + Down 38.0c + fees = 104.28c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:29 PT,sum_arb_1h,1h,1796032800,810.7,skip,no_arb,,,0.9896,,0.9900,,0.00,0.00,71.5800,71.1720,Up 99.0c + Down 1.9c + fees = 101.10c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:29 PT,sum_arb_5m,5m,1796035500,210.7,skip,no_arb,,,0.6703,,0.8000,,0.00,0.00,71.5800,71.5418,Up 80.0c + Down 22.0c + fees = 104.32c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:41 PT,control,5m,1796035500,198.7,skip,hour_filter,,,0.7558,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:46:41 PT,model_lead,5m,1796035500,198.7,skip,edge_small,Up,0.7754,0.7558,0.7950,0.8000,-0.0358,0.00,0.00,71.6000,71.5418,Up at 80c: my estimate 78% beats price+fee by only -3.6c (need 4c).
+2026-11-30 02:46:41 PT,trend_volume,5m,1796035500,198.7,skip,choppy,,,0.7558,0.7950,,,0.00,0.00,71.6000,71.5418,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:46:41 PT,trend_down,5m,1796035500,198.7,skip,hour_filter,,,0.7558,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:46:41 PT,breakdown,5m,1796035500,198.7,skip,no_breakout,,,0.7558,0.7950,,,0.00,0.00,71.6000,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:46:41 PT,max_profit,5m,1796035500,198.7,skip,no_signal,,,0.7558,,,,0.00,0.00,71.6000,71.5418,No source strategy has a clear entry in this 5m window (199s left). Cash $13.05.
+2026-11-30 02:46:41 PT,auto_pick,5m,1796035500,198.7,skip,hour_filter,,,0.7558,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:46:41 PT,bankroll_20,5m,1796035500,198.7,skip,hour_filter,,,0.7558,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:46:49 PT,sum_arb_15m,15m,1796035500,790.7,skip,no_arb,,,0.6470,,0.6900,,0.00,0.00,71.6075,71.5418,Up 69.0c + Down 32.0c + fees = 104.02c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:49 PT,sum_arb_1h,1h,1796032800,790.7,skip,no_arb,,,0.9938,,0.9930,,0.00,0.00,71.6075,71.1720,Up 99.3c + Down 1.9c + fees = 101.38c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:46:49 PT,sum_arb_5m,5m,1796035500,190.7,skip,no_arb,,,0.7882,,0.8900,,0.00,0.00,71.6075,71.5418,Up 89.0c + Down 12.0c + fees = 102.42c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:01 PT,control,5m,1796035500,178.7,skip,hour_filter,,,0.8123,,,,0.00,0.00,71.6120,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:47:01 PT,model_lead,5m,1796035500,178.7,skip,timing,,,0.8123,0.8750,,,0.00,0.00,71.6120,71.5418,Only bets with 180-240s left; 179s left now.
+2026-11-30 02:47:01 PT,trend_volume,5m,1796035500,178.7,skip,choppy,,,0.8123,0.8750,,,0.00,0.00,71.6120,71.5418,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-11-30 02:47:01 PT,trend_down,5m,1796035500,178.7,skip,hour_filter,,,0.8123,,,,0.00,0.00,71.6120,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:47:01 PT,breakdown,5m,1796035500,178.7,skip,no_breakout,,,0.8123,0.8750,,,0.00,0.00,71.6120,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:47:01 PT,max_profit,5m,1796035500,178.7,skip,no_signal,,,0.8123,,,,0.00,0.00,71.6120,71.5418,No source strategy has a clear entry in this 5m window (179s left). Cash $13.05.
+2026-11-30 02:47:01 PT,auto_pick,5m,1796035500,178.7,skip,hour_filter,,,0.8123,,,,0.00,0.00,71.6120,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:47:01 PT,bankroll_20,5m,1796035500,178.7,skip,hour_filter,,,0.8123,,,,0.00,0.00,71.6120,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:47:09 PT,sum_arb_15m,15m,1796035500,770.7,skip,no_arb,,,0.6775,,0.7100,,0.00,0.00,71.6210,71.5418,Up 71.0c + Down 31.0c + fees = 104.94c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:09 PT,sum_arb_1h,1h,1796032800,770.7,skip,no_arb,,,0.9955,,0.9940,,0.00,0.00,71.6210,71.1720,Up 99.4c + Down 1.0c + fees = 100.51c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:09 PT,sum_arb_5m,5m,1796035500,170.7,skip,no_arb,,,0.8475,,0.9300,,0.00,0.00,71.6210,71.5418,Up 93.0c + Down 8.0c + fees = 101.97c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:21 PT,control,5m,1796035500,158.7,skip,hour_filter,,,0.8649,,,,0.00,0.00,71.6235,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:47:21 PT,trend_volume,5m,1796035500,158.7,skip,choppy,,,0.8649,0.8950,,,0.00,0.00,71.6235,71.5418,"Choppy: price went back and forth (straightness 0.08, need 0.15)."
+2026-11-30 02:47:21 PT,trend_down,5m,1796035500,158.7,skip,hour_filter,,,0.8649,,,,0.00,0.00,71.6235,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:47:21 PT,breakdown,5m,1796035500,158.7,skip,no_breakout,,,0.8649,0.8950,,,0.00,0.00,71.6235,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:47:21 PT,max_profit,5m,1796035500,158.7,skip,no_signal,,,0.8649,,,,0.00,0.00,71.6235,71.5418,No source strategy has a clear entry in this 5m window (159s left). Cash $13.05.
+2026-11-30 02:47:21 PT,auto_pick,5m,1796035500,158.7,skip,hour_filter,,,0.8649,,,,0.00,0.00,71.6235,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:47:21 PT,bankroll_20,5m,1796035500,158.7,skip,hour_filter,,,0.8649,,,,0.00,0.00,71.6235,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:47:29 PT,sum_arb_15m,15m,1796035500,750.7,skip,no_arb,,,0.6616,,0.6600,,0.00,0.00,71.6125,71.5418,Up 66.0c + Down 36.0c + fees = 105.18c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:29 PT,sum_arb_1h,1h,1796032800,750.7,skip,no_arb,,,0.9953,,0.9940,,0.00,0.00,71.6125,71.1720,Up 99.4c + Down 1.8c + fees = 101.37c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:29 PT,sum_arb_5m,5m,1796035500,150.7,skip,no_arb,,,0.8372,,0.8800,,0.00,0.00,71.6125,71.5418,Up 88.0c + Down 13.0c + fees = 102.53c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:41 PT,control,5m,1796035500,138.7,skip,hour_filter,,,0.8522,,,,0.00,0.00,71.6135,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:47:41 PT,trend_volume,5m,1796035500,138.7,skip,choppy,,,0.8522,0.8500,,,0.00,0.00,71.6135,71.5418,"Choppy: price went back and forth (straightness 0.08, need 0.15)."
+2026-11-30 02:47:41 PT,trend_down,5m,1796035500,138.7,skip,hour_filter,,,0.8522,,,,0.00,0.00,71.6135,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:47:41 PT,breakdown,5m,1796035500,138.7,skip,no_breakout,,,0.8522,0.8500,,,0.00,0.00,71.6135,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:47:41 PT,max_profit,5m,1796035500,138.7,skip,no_signal,,,0.8522,,,,0.00,0.00,71.6135,71.5418,No source strategy has a clear entry in this 5m window (139s left). Cash $13.05.
+2026-11-30 02:47:41 PT,auto_pick,5m,1796035500,138.7,skip,hour_filter,,,0.8522,,,,0.00,0.00,71.6135,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:47:41 PT,bankroll_20,5m,1796035500,138.7,skip,hour_filter,,,0.8522,,,,0.00,0.00,71.6135,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:47:49 PT,sum_arb_15m,15m,1796035500,730.7,skip,no_arb,,,0.6439,,0.6600,,0.00,0.00,71.6035,71.5418,Up 66.0c + Down 35.0c + fees = 104.16c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:49 PT,sum_arb_1h,1h,1796032800,730.7,skip,no_arb,,,0.9950,,0.9940,,0.00,0.00,71.6035,71.1720,Up 99.4c + Down 1.9c + fees = 101.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:47:49 PT,sum_arb_5m,5m,1796035500,130.7,skip,no_arb,,,0.8243,,0.9100,,0.00,0.00,71.6035,71.5418,Up 91.0c + Down 11.0c + fees = 103.26c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:01 PT,max_profit,15m,1796035500,718.7,skip,no_signal,,,0.6372,,,,0.00,0.00,71.6000,71.5418,No source strategy has a clear entry in this 15m window (719s left). Cash $13.05.
+2026-11-30 02:48:01 PT,control,5m,1796035500,118.7,skip,hour_filter,,,0.8240,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:48:01 PT,trend_volume,5m,1796035500,118.7,skip,choppy,,,0.8240,0.8500,,,0.00,0.00,71.6000,71.5418,"Choppy: price went back and forth (straightness 0.08, need 0.15)."
+2026-11-30 02:48:01 PT,trend_down,5m,1796035500,118.7,skip,hour_filter,,,0.8240,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:48:01 PT,breakdown,5m,1796035500,118.7,skip,no_breakout,,,0.8240,0.8500,,,0.00,0.00,71.6000,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:48:01 PT,auto_pick,5m,1796035500,118.7,skip,hour_filter,,,0.8240,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:48:01 PT,bankroll_20,5m,1796035500,118.7,skip,hour_filter,,,0.8240,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:48:09 PT,sum_arb_15m,15m,1796035500,710.7,skip,no_arb,,,0.6289,,0.6200,,0.00,0.00,71.5960,71.5418,Up 62.0c + Down 39.0c + fees = 104.31c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:09 PT,sum_arb_1h,1h,1796032800,710.7,skip,no_arb,,,0.9949,,0.9940,,0.00,0.00,71.5960,71.1720,Up 99.4c + Down 1.9c + fees = 101.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:09 PT,sum_arb_5m,5m,1796035500,110.7,skip,no_arb,,,0.8170,,0.8800,,0.00,0.00,71.5960,71.5418,Up 88.0c + Down 13.0c + fees = 102.53c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:21 PT,max_profit,15m,1796035500,698.7,skip,no_signal,,,0.6391,,,,0.00,0.00,71.6000,71.5418,No source strategy has a clear entry in this 15m window (699s left). Cash $13.05.
+2026-11-30 02:48:21 PT,control,5m,1796035500,98.7,skip,hour_filter,,,0.8510,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:48:21 PT,trend_volume,5m,1796035500,98.7,skip,choppy,,,0.8510,0.9500,,,0.00,0.00,71.6000,71.5418,"Choppy: price went back and forth (straightness 0.07, need 0.15)."
+2026-11-30 02:48:21 PT,trend_down,5m,1796035500,98.7,skip,hour_filter,,,0.8510,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:48:21 PT,breakdown,5m,1796035500,98.7,skip,no_breakout,,,0.8510,0.9500,,,0.00,0.00,71.6000,71.5418,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:48:21 PT,auto_pick,5m,1796035500,98.7,skip,hour_filter,,,0.8510,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:48:21 PT,bankroll_20,5m,1796035500,98.7,skip,hour_filter,,,0.8510,,,,0.00,0.00,71.6000,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:48:29 PT,sum_arb_15m,15m,1796035500,690.7,skip,no_arb,,,0.6490,,0.6400,,0.00,0.00,71.6040,71.5418,Up 64.0c + Down 37.0c + fees = 104.24c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:29 PT,sum_arb_1h,1h,1796032800,690.7,skip,no_arb,,,0.9960,,0.9950,,0.00,0.00,71.6040,71.1720,Up 99.5c + Down 1.0c + fees = 100.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:29 PT,sum_arb_5m,5m,1796035500,90.7,skip,no_arb,,,0.8796,,0.9200,,0.00,0.00,71.6040,71.5418,Up 92.0c + Down 10.0c + fees = 103.15c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:41 PT,max_profit,15m,1796035500,678.7,skip,no_signal,,,0.6236,,,,0.00,0.00,71.5925,71.5418,No source strategy has a clear entry in this 15m window (679s left). Cash $13.05.
+2026-11-30 02:48:41 PT,control,5m,1796035500,78.7,skip,hour_filter,,,0.8528,,,,0.00,0.00,71.5925,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:48:41 PT,auto_pick,5m,1796035500,78.7,skip,hour_filter,,,0.8528,,,,0.00,0.00,71.5925,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:48:41 PT,bankroll_20,5m,1796035500,78.7,skip,hour_filter,,,0.8528,,,,0.00,0.00,71.5925,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:48:49 PT,sum_arb_15m,15m,1796035500,670.7,skip,no_arb,,,0.6419,,0.6300,,0.00,0.00,71.6000,71.5418,Up 63.0c + Down 40.0c + fees = 106.31c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:49 PT,sum_arb_1h,1h,1796032800,670.7,skip,no_arb,,,0.9962,,0.9950,,0.00,0.00,71.6000,71.1720,Up 99.5c + Down 1.0c + fees = 100.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:48:49 PT,sum_arb_5m,5m,1796035500,70.7,skip,no_arb,,,0.9020,,0.9500,,0.00,0.00,71.6000,71.5418,Up 95.0c + Down 7.0c + fees = 102.79c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:01 PT,max_profit,15m,1796035500,658.7,skip,no_signal,,,0.5781,,,,0.00,0.00,71.5730,71.5418,No source strategy has a clear entry in this 15m window (659s left). Cash $13.05.
+2026-11-30 02:49:01 PT,control,5m,1796035500,58.7,skip,hour_filter,,,0.7859,,,,0.00,0.00,71.5730,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:49:01 PT,auto_pick,5m,1796035500,58.7,skip,hour_filter,,,0.7859,,,,0.00,0.00,71.5730,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:49:01 PT,bankroll_20,5m,1796035500,58.7,skip,hour_filter,,,0.7859,,,,0.00,0.00,71.5730,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:49:09 PT,sum_arb_15m,15m,1796035500,650.7,skip,no_arb,,,0.6044,,0.6000,,0.00,0.00,71.5835,71.5418,Up 60.0c + Down 42.0c + fees = 105.39c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:09 PT,sum_arb_1h,1h,1796032800,650.7,skip,no_arb,,,0.9955,,0.9950,,0.00,0.00,71.5835,71.1720,Up 99.5c + Down 1.0c + fees = 100.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:09 PT,sum_arb_5m,5m,1796035500,50.7,skip,no_arb,,,0.8726,,0.9900,,0.00,0.00,71.5835,71.5418,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:21 PT,max_profit,15m,1796035500,638.7,skip,no_signal,,,0.5905,,,,0.00,0.00,71.5775,71.5418,No source strategy has a clear entry in this 15m window (639s left). Cash $13.05.
+2026-11-30 02:49:21 PT,control,5m,1796035500,38.7,skip,hour_filter,,,0.8665,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:49:21 PT,auto_pick,5m,1796035500,38.7,skip,hour_filter,,,0.8665,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:49:21 PT,bankroll_20,5m,1796035500,38.7,skip,hour_filter,,,0.8665,,,,0.00,0.00,71.5775,71.5418,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:49:29 PT,sum_arb_15m,15m,1796035500,630.7,skip,no_arb,,,0.5848,,0.5500,,0.00,0.00,71.5750,71.5418,Up 55.0c + Down 46.0c + fees = 104.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:29 PT,sum_arb_1h,1h,1796032800,630.7,skip,no_arb,,,0.9953,,0.9950,,0.00,0.00,71.5750,71.1720,Up 99.5c + Down 1.0c + fees = 100.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:29 PT,sum_arb_5m,5m,1796035500,30.7,skip,no_book,,,0.8679,,,,0.00,0.00,71.5750,71.5418,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:49:41 PT,max_profit,15m,1796035500,618.6,skip,no_signal,,,0.5537,,,,0.00,0.00,71.5625,71.5418,No source strategy has a clear entry in this 15m window (619s left). Cash $13.05.
+2026-11-30 02:49:49 PT,sum_arb_15m,15m,1796035500,610.6,skip,no_arb,,,0.5541,,0.5500,,0.00,0.00,71.5625,71.5418,Up 55.0c + Down 47.0c + fees = 105.48c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:49 PT,sum_arb_1h,1h,1796032800,610.6,skip,no_arb,,,0.9947,,0.9950,,0.00,0.00,71.5625,71.1720,Up 99.5c + Down 1.0c + fees = 100.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:49:49 PT,sum_arb_5m,5m,1796035500,10.6,skip,no_book,,,0.8561,,,,0.00,0.00,71.5625,71.5418,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:50:01 PT,max_profit,15m,1796035500,598.6,skip,no_signal,,,0.5284,,,,0.00,0.00,71.5525,71.5418,No source strategy has a clear entry in this 15m window (599s left). Cash $13.05.
+2026-11-30 02:50:09 PT,sum_arb_15m,15m,1796035500,590.6,skip,no_arb,,,0.5219,,0.5300,,0.00,0.00,71.5500,71.5418,Up 53.0c + Down 49.0c + fees = 105.49c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:09 PT,sum_arb_1h,1h,1796032800,590.6,skip,no_arb,,,0.9941,,0.9950,,0.00,0.00,71.5500,71.1720,Up 99.5c + Down 1.9c + fees = 101.57c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:09 PT,sum_arb_5m,5m,1796035800,290.6,skip,no_arb,,,0.4140,,0.4300,,0.00,0.00,71.5500,71.5725,Up 43.0c + Down 59.0c + fees = 105.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:21 PT,max_profit,15m,1796035500,578.6,skip,no_signal,,,0.5625,,,,0.00,0.00,71.5650,71.5418,No source strategy has a clear entry in this 15m window (579s left). Cash $13.05.
+2026-11-30 02:50:29 PT,sum_arb_15m,15m,1796035500,570.6,skip,no_arb,,,0.6029,,0.6200,,0.00,0.00,71.5800,71.5418,Up 62.0c + Down 40.0c + fees = 105.33c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:29 PT,sum_arb_1h,1h,1796032800,570.6,skip,no_arb,,,0.9973,,0.9970,,0.00,0.00,71.5800,71.1720,Up 99.7c + Down 0.9c + fees = 100.68c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:29 PT,sum_arb_5m,5m,1796035800,270.6,skip,no_arb,,,0.5303,,0.5600,,0.00,0.00,71.5800,71.5725,Up 56.0c + Down 46.0c + fees = 105.46c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:41 PT,max_profit,15m,1796035500,558.6,skip,no_signal,,,0.6132,,,,0.00,0.00,71.5835,71.5418,No source strategy has a clear entry in this 15m window (559s left). Cash $13.05.
+2026-11-30 02:50:49 PT,sum_arb_15m,15m,1796035500,550.6,skip,no_arb,,,0.6286,,0.6900,,0.00,0.00,71.5890,71.5418,Up 69.0c + Down 33.0c + fees = 105.04c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:49 PT,sum_arb_1h,1h,1796032800,550.6,skip,no_arb,,,0.9981,,0.9980,,0.00,0.00,71.5890,71.1720,Up 99.8c + Down 0.5c + fees = 100.35c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:49 PT,sum_arb_5m,5m,1796035800,250.6,skip,no_arb,,,0.5690,,0.6800,,0.00,0.00,71.5890,71.5725,Up 68.0c + Down 34.0c + fees = 105.09c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:50:57 PT,down_ride_15m,15m,1796035500,542.6,skip,timing,,,0.6543,0.6750,,,0.00,0.00,71.5985,71.5418,Only bets with 270-540s left; 543s left now.
+2026-11-30 02:51:01 PT,max_profit,15m,1796035500,538.6,skip,no_signal,,,0.6419,,,,0.00,0.00,71.5935,71.5418,No source strategy has a clear entry in this 15m window (539s left). Cash $13.05.
+2026-11-30 02:51:01 PT,control,5m,1796035800,238.6,skip,hour_filter,,,0.5899,,,,0.00,0.00,71.5935,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:51:01 PT,model_lead,5m,1796035800,238.6,skip,lead_small,Up,0.6274,0.5899,0.6650,,,0.00,0.00,71.5935,71.5725,Lead gate: SOL is $+0.021 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:51:01 PT,trend_volume,5m,1796035800,238.6,skip,choppy,,,0.5899,0.6650,,,0.00,0.00,71.5935,71.5725,"Choppy: price went back and forth (straightness 0.07, need 0.15)."
+2026-11-30 02:51:01 PT,trend_down,5m,1796035800,238.6,skip,hour_filter,,,0.5899,,,,0.00,0.00,71.5935,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:51:01 PT,breakdown,5m,1796035800,238.6,skip,no_breakout,,,0.5899,0.6650,,,0.00,0.00,71.5935,71.5725,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:51:01 PT,auto_pick,5m,1796035800,238.6,skip,hour_filter,,,0.5899,,,,0.00,0.00,71.5935,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:51:01 PT,bankroll_20,5m,1796035800,238.6,skip,hour_filter,,,0.5899,,,,0.00,0.00,71.5935,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:51:09 PT,sum_arb_15m,15m,1796035500,530.6,skip,no_arb,,,0.6573,,0.6900,,0.00,0.00,71.5990,71.5418,Up 69.0c + Down 33.0c + fees = 105.04c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:09 PT,sum_arb_1h,1h,1796032800,530.6,skip,no_arb,,,0.9987,,0.9980,,0.00,0.00,71.5990,71.1720,Up 99.8c + Down 0.5c + fees = 100.35c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:09 PT,sum_arb_5m,5m,1796035800,230.6,skip,no_arb,,,0.6148,,0.6800,,0.00,0.00,71.5990,71.5725,Up 68.0c + Down 34.0c + fees = 105.09c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:17 PT,down_ride_15m,15m,1796035500,522.6,skip,side_not_allowed,Up,0.6832,0.6715,0.6950,,,0.00,0.00,71.6040,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:51:21 PT,max_profit,15m,1796035500,518.6,skip,no_signal,,,0.6591,,,,0.00,0.00,71.5990,71.5418,No source strategy has a clear entry in this 15m window (519s left). Cash $13.05.
+2026-11-30 02:51:21 PT,control,5m,1796035800,218.6,skip,hour_filter,,,0.6182,,,,0.00,0.00,71.5990,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:51:21 PT,model_lead,5m,1796035800,218.6,skip,lead_small,Up,0.6266,0.6182,0.6350,,,0.00,0.00,71.5990,71.5725,Lead gate: SOL is $+0.027 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:51:21 PT,trend_volume,5m,1796035800,218.6,skip,choppy,,,0.6182,0.6350,,,0.00,0.00,71.5990,71.5725,"Choppy: price went back and forth (straightness 0.07, need 0.15)."
+2026-11-30 02:51:21 PT,trend_down,5m,1796035800,218.6,skip,hour_filter,,,0.6182,,,,0.00,0.00,71.5990,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:51:21 PT,breakdown,5m,1796035800,218.6,skip,no_breakout,,,0.6182,0.6350,,,0.00,0.00,71.5990,71.5725,Price is inside its 30-min range ($71.39-$71.77); no breakout.
+2026-11-30 02:51:21 PT,auto_pick,5m,1796035800,218.6,skip,hour_filter,,,0.6182,,,,0.00,0.00,71.5990,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:51:21 PT,bankroll_20,5m,1796035800,218.6,skip,hour_filter,,,0.6182,,,,0.00,0.00,71.5990,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:51:29 PT,sum_arb_15m,15m,1796035500,510.6,skip,no_arb,,,0.6537,,0.7100,,0.00,0.00,71.5965,71.5418,Up 71.0c + Down 31.0c + fees = 104.94c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:29 PT,sum_arb_1h,1h,1796032800,510.6,skip,no_arb,,,0.9989,,0.9990,,0.00,0.00,71.5965,71.1720,Up 99.9c + Down 0.5c + fees = 100.44c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:29 PT,sum_arb_5m,5m,1796035800,210.6,skip,no_arb,,,0.6095,,0.7200,,0.00,0.00,71.5965,71.5725,Up 72.0c + Down 29.0c + fees = 103.85c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:37 PT,down_ride_15m,15m,1796035500,502.6,skip,side_not_allowed,Up,0.7277,0.6903,0.7650,,,0.00,0.00,71.6100,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:51:41 PT,max_profit,15m,1796035500,498.6,skip,no_signal,,,0.7025,,,,0.00,0.00,71.6145,71.5418,No source strategy has a clear entry in this 15m window (499s left). Cash $13.05.
+2026-11-30 02:51:41 PT,control,5m,1796035800,198.6,skip,hour_filter,,,0.6922,,,,0.00,0.00,71.6145,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:51:41 PT,model_lead,5m,1796035800,198.6,skip,ask_band,Up,0.7561,0.6922,0.8200,0.8300,-0.0838,0.00,0.00,71.6145,71.5725,"Up costs 83c, outside this variant's 0.2-0.8 price range."
+2026-11-30 02:51:41 PT,trend_volume,5m,1796035800,198.6,skip,choppy,,,0.6922,0.8200,,,0.00,0.00,71.6145,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:51:41 PT,trend_down,5m,1796035800,198.6,skip,hour_filter,,,0.6922,,,,0.00,0.00,71.6145,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:51:41 PT,breakdown,5m,1796035800,198.6,skip,no_breakout,,,0.6922,0.8200,,,0.00,0.00,71.6145,71.5725,Price is inside its 30-min range ($71.39-$71.67); no breakout.
+2026-11-30 02:51:41 PT,auto_pick,5m,1796035800,198.6,skip,hour_filter,,,0.6922,,,,0.00,0.00,71.6145,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:51:41 PT,bankroll_20,5m,1796035800,198.6,skip,hour_filter,,,0.6922,,,,0.00,0.00,71.6145,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:51:49 PT,sum_arb_15m,15m,1796035500,490.6,skip,no_arb,,,0.7302,,0.8300,,0.00,0.00,71.6250,71.5418,Up 83.0c + Down 19.0c + fees = 104.06c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:49 PT,sum_arb_1h,1h,1796032800,490.6,skip,no_arb,,,0.9996,,0.9990,,0.00,0.00,71.6250,71.1720,Up 99.9c + Down 0.5c + fees = 100.44c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:49 PT,sum_arb_5m,5m,1796035800,190.6,skip,no_arb,,,0.7395,,0.9000,,0.00,0.00,71.6250,71.5725,Up 90.0c + Down 11.0c + fees = 102.32c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:51:57 PT,down_ride_15m,15m,1796035500,482.6,skip,side_not_allowed,Up,0.8212,0.7673,0.8750,,,0.00,0.00,71.6400,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:52:01 PT,max_profit,15m,1796035500,478.6,skip,no_signal,,,0.7683,,,,0.00,0.00,71.6400,71.5418,No source strategy has a clear entry in this 15m window (479s left). Cash $13.05.
+2026-11-30 02:52:01 PT,control,5m,1796035800,178.6,skip,hour_filter,,,0.8038,,,,0.00,0.00,71.6400,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:52:01 PT,model_lead,5m,1796035800,178.6,skip,timing,,,0.8038,0.9050,,,0.00,0.00,71.6400,71.5725,Only bets with 180-240s left; 179s left now.
+2026-11-30 02:52:01 PT,trend_volume,5m,1796035800,178.6,skip,choppy,,,0.8038,0.9050,,,0.00,0.00,71.6400,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:52:01 PT,trend_down,5m,1796035800,178.6,skip,hour_filter,,,0.8038,,,,0.00,0.00,71.6400,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:52:01 PT,breakdown,5m,1796035800,178.6,skip,no_breakout,,,0.8038,0.9050,,,0.00,0.00,71.6400,71.5725,Price is inside its 30-min range ($71.39-$71.67); no breakout.
+2026-11-30 02:52:01 PT,auto_pick,5m,1796035800,178.6,skip,hour_filter,,,0.8038,,,,0.00,0.00,71.6400,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:52:01 PT,bankroll_20,5m,1796035800,178.6,skip,hour_filter,,,0.8038,,,,0.00,0.00,71.6400,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:52:09 PT,sum_arb_15m,15m,1796035500,470.6,skip,no_arb,,,0.7468,,0.8200,,0.00,0.00,71.6300,71.5418,Up 82.0c + Down 20.0c + fees = 104.15c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:09 PT,sum_arb_1h,1h,1796032800,470.6,skip,no_arb,,,0.9997,,0.9990,,0.00,0.00,71.6300,71.1720,Up 99.9c + Down 0.3c + fees = 100.23c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:09 PT,sum_arb_5m,5m,1796035800,170.6,skip,no_arb,,,0.7727,,0.9100,,0.00,0.00,71.6300,71.5725,Up 91.0c + Down 10.0c + fees = 102.20c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:17 PT,down_ride_15m,15m,1796035500,462.6,skip,side_not_allowed,Up,0.7865,0.7780,0.7950,,,0.00,0.00,71.6425,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:52:21 PT,max_profit,15m,1796035500,458.6,skip,no_signal,,,0.7790,,,,0.00,0.00,71.6425,71.5418,No source strategy has a clear entry in this 15m window (459s left). Cash $13.05.
+2026-11-30 02:52:21 PT,control,5m,1796035800,158.6,skip,hour_filter,,,0.8286,,,,0.00,0.00,71.6425,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:52:21 PT,trend_volume,5m,1796035800,158.6,skip,choppy,,,0.8286,0.8250,,,0.00,0.00,71.6425,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:52:21 PT,trend_down,5m,1796035800,158.6,skip,hour_filter,,,0.8286,,,,0.00,0.00,71.6425,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:52:21 PT,breakdown,5m,1796035800,158.6,skip,no_breakout,,,0.8286,0.8250,,,0.00,0.00,71.6425,71.5725,Price is inside its 30-min range ($71.39-$71.67); no breakout.
+2026-11-30 02:52:21 PT,auto_pick,5m,1796035800,158.6,skip,hour_filter,,,0.8286,,,,0.00,0.00,71.6425,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:52:21 PT,bankroll_20,5m,1796035800,158.6,skip,hour_filter,,,0.8286,,,,0.00,0.00,71.6425,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:52:29 PT,sum_arb_15m,15m,1796035500,450.6,skip,no_arb,,,0.7696,,0.8700,,0.00,0.00,71.6375,71.5418,Up 87.0c + Down 15.0c + fees = 103.68c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:29 PT,sum_arb_1h,1h,1796032800,450.6,skip,no_arb,,,0.9998,,0.9990,,0.00,0.00,71.6375,71.1720,Up 99.9c + Down 0.3c + fees = 100.23c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:29 PT,sum_arb_5m,5m,1796035800,150.6,skip,no_arb,,,0.8179,,0.9600,,0.00,0.00,71.6375,71.5725,Up 96.0c + Down 5.0c + fees = 101.60c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:37 PT,down_ride_15m,15m,1796035500,442.6,skip,side_not_allowed,Up,0.8502,0.8054,0.8950,,,0.00,0.00,71.6525,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:52:41 PT,max_profit,15m,1796035500,438.6,skip,no_signal,,,0.8170,,,,0.00,0.00,71.6575,71.5418,No source strategy has a clear entry in this 15m window (439s left). Cash $13.05.
+2026-11-30 02:52:41 PT,control,5m,1796035800,138.6,skip,hour_filter,,,0.8933,,,,0.00,0.00,71.6575,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:52:41 PT,trend_volume,5m,1796035800,138.6,skip,choppy,,,0.8933,0.9650,,,0.00,0.00,71.6575,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:52:41 PT,trend_down,5m,1796035800,138.6,skip,hour_filter,,,0.8933,,,,0.00,0.00,71.6575,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:52:41 PT,breakdown,5m,1796035800,138.6,skip,no_breakout,,,0.8933,0.9650,,,0.00,0.00,71.6575,71.5725,Price is inside its 30-min range ($71.39-$71.66); no breakout.
+2026-11-30 02:52:41 PT,auto_pick,5m,1796035800,138.6,skip,hour_filter,,,0.8933,,,,0.00,0.00,71.6575,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:52:41 PT,bankroll_20,5m,1796035800,138.6,skip,hour_filter,,,0.8933,,,,0.00,0.00,71.6575,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:52:49 PT,sum_arb_15m,15m,1796035500,430.5,skip,no_arb,,,0.8193,,0.9100,,0.00,0.00,71.6575,71.5418,Up 91.0c + Down 11.0c + fees = 103.26c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:49 PT,sum_arb_1h,1h,1796032800,430.5,skip,no_arb,,,0.9999,,0.9990,,0.00,0.00,71.6575,71.1720,Up 99.9c + Down 0.3c + fees = 100.23c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:49 PT,sum_arb_5m,5m,1796035800,130.5,skip,no_arb,,,0.9011,,0.9900,,0.00,0.00,71.6575,71.5725,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:52:57 PT,down_ride_15m,15m,1796035500,422.5,skip,side_not_allowed,Up,0.8633,0.8217,0.9050,,,0.00,0.00,71.6575,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:53:01 PT,max_profit,15m,1796035500,418.5,skip,no_signal,,,0.8613,,,,0.00,0.00,71.6775,71.5418,No source strategy has a clear entry in this 15m window (419s left). Cash $13.05.
+2026-11-30 02:53:01 PT,control,5m,1796035800,118.5,skip,hour_filter,,,0.9539,,,,0.00,0.00,71.6775,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:53:01 PT,trend_volume,5m,1796035800,118.5,skip,choppy,,,0.9539,0.9850,,,0.00,0.00,71.6775,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:53:01 PT,trend_down,5m,1796035800,118.5,skip,hour_filter,,,0.9539,,,,0.00,0.00,71.6775,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:53:01 PT,breakdown,5m,1796035800,118.5,skip,no_breakout,,,0.9539,0.9850,,,0.00,0.00,71.6775,71.5725,Price is inside its 30-min range ($71.39-$71.66); no breakout.
+2026-11-30 02:53:01 PT,auto_pick,5m,1796035800,118.5,skip,hour_filter,,,0.9539,,,,0.00,0.00,71.6775,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:53:01 PT,bankroll_20,5m,1796035800,118.5,skip,hour_filter,,,0.9539,,,,0.00,0.00,71.6775,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:53:09 PT,sum_arb_15m,15m,1796035500,410.5,skip,no_arb,,,0.8565,,0.9000,,0.00,0.00,71.6735,71.5418,Up 90.0c + Down 12.0c + fees = 103.37c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:09 PT,sum_arb_1h,1h,1796032800,410.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6735,71.1720,Up 99.9c + Down 0.3c + fees = 100.23c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:09 PT,sum_arb_5m,5m,1796035800,110.5,skip,no_arb,,,0.9544,,0.9900,,0.00,0.00,71.6735,71.5725,Up 99.0c + Down 3.0c + fees = 102.27c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:17 PT,down_ride_15m,15m,1796035500,402.5,skip,side_not_allowed,Up,0.8599,0.8497,0.8700,,,0.00,0.00,71.6685,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:53:21 PT,max_profit,15m,1796035500,398.5,skip,no_signal,,,0.8413,,,,0.00,0.00,71.6635,71.5418,No source strategy has a clear entry in this 15m window (399s left). Cash $13.05.
+2026-11-30 02:53:21 PT,control,5m,1796035800,98.5,skip,hour_filter,,,0.9487,,,,0.00,0.00,71.6635,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:53:21 PT,trend_volume,5m,1796035800,98.5,skip,choppy,,,0.9487,0.9850,,,0.00,0.00,71.6635,71.5725,"Choppy: price went back and forth (straightness 0.14, need 0.15)."
+2026-11-30 02:53:21 PT,trend_down,5m,1796035800,98.5,skip,hour_filter,,,0.9487,,,,0.00,0.00,71.6635,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:53:21 PT,breakdown,5m,1796035800,98.5,skip,no_breakout,,,0.9487,0.9850,,,0.00,0.00,71.6635,71.5725,Price is inside its 30-min range ($71.39-$71.66); no breakout.
+2026-11-30 02:53:21 PT,auto_pick,5m,1796035800,98.5,skip,hour_filter,,,0.9487,,,,0.00,0.00,71.6635,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:53:21 PT,bankroll_20,5m,1796035800,98.5,skip,hour_filter,,,0.9487,,,,0.00,0.00,71.6635,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:53:29 PT,sum_arb_15m,15m,1796035500,390.5,skip,no_arb,,,0.8264,,0.9200,,0.00,0.00,71.6550,71.5418,Up 92.0c + Down 11.0c + fees = 104.20c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:29 PT,sum_arb_1h,1h,1796032800,390.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6550,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:29 PT,sum_arb_5m,5m,1796035800,90.5,skip,no_book,,,0.9407,,,,0.00,0.00,71.6550,71.5725,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:53:37 PT,down_ride_15m,15m,1796035500,382.5,skip,side_not_allowed,Up,0.8743,0.8236,0.9250,,,0.00,0.00,71.6525,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:53:41 PT,max_profit,15m,1796035500,378.5,skip,no_signal,,,0.8250,,,,0.00,0.00,71.6525,71.5418,No source strategy has a clear entry in this 15m window (379s left). Cash $13.05.
+2026-11-30 02:53:41 PT,control,5m,1796035800,78.5,skip,hour_filter,,,0.9515,,,,0.00,0.00,71.6525,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:53:41 PT,auto_pick,5m,1796035800,78.5,skip,hour_filter,,,0.9515,,,,0.00,0.00,71.6525,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:53:41 PT,bankroll_20,5m,1796035800,78.5,skip,hour_filter,,,0.9515,,,,0.00,0.00,71.6525,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:53:49 PT,sum_arb_15m,15m,1796035500,370.5,skip,no_arb,,,0.8583,,0.9300,,0.00,0.00,71.6675,71.5418,Up 93.0c + Down 9.0c + fees = 103.03c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:49 PT,sum_arb_1h,1h,1796032800,370.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6675,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:53:49 PT,sum_arb_5m,5m,1796035800,70.5,skip,no_book,,,0.9829,,,,0.00,0.00,71.6675,71.5725,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:53:57 PT,down_ride_15m,15m,1796035500,362.5,skip,side_not_allowed,Up,0.9024,0.8749,0.9300,,,0.00,0.00,71.6750,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:54:01 PT,max_profit,15m,1796035500,358.5,skip,no_signal,,,0.8672,,,,0.00,0.00,71.6700,71.5418,No source strategy has a clear entry in this 15m window (359s left). Cash $13.05.
+2026-11-30 02:54:01 PT,control,5m,1796035800,58.5,skip,hour_filter,,,0.9934,,,,0.00,0.00,71.6700,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:54:01 PT,auto_pick,5m,1796035800,58.5,skip,hour_filter,,,0.9934,,,,0.00,0.00,71.6700,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:54:01 PT,bankroll_20,5m,1796035800,58.5,skip,hour_filter,,,0.9934,,,,0.00,0.00,71.6700,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:54:09 PT,sum_arb_15m,15m,1796035500,350.5,skip,no_arb,,,0.8791,,0.9400,,0.00,0.00,71.6750,71.5418,Up 94.0c + Down 8.0c + fees = 102.91c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:09 PT,sum_arb_1h,1h,1796032800,350.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6750,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:09 PT,sum_arb_5m,5m,1796035800,50.5,skip,no_book,,,0.9977,,,,0.00,0.00,71.6750,71.5725,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:54:17 PT,down_ride_15m,15m,1796035500,342.5,skip,side_not_allowed,Up,0.9165,0.8879,0.9450,,,0.00,0.00,71.6775,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:54:21 PT,max_profit,15m,1796035500,338.5,skip,no_signal,,,0.9054,,,,0.00,0.00,71.6875,71.5418,No source strategy has a clear entry in this 15m window (339s left). Cash $13.05.
+2026-11-30 02:54:21 PT,control,5m,1796035800,38.5,skip,hour_filter,,,0.9997,,,,0.00,0.00,71.6875,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:54:21 PT,auto_pick,5m,1796035800,38.5,skip,hour_filter,,,0.9997,,,,0.00,0.00,71.6875,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:54:21 PT,bankroll_20,5m,1796035800,38.5,skip,hour_filter,,,0.9997,,,,0.00,0.00,71.6875,71.5725,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:54:29 PT,sum_arb_15m,15m,1796035500,330.5,skip,no_arb,,,0.9044,,0.9500,,0.00,0.00,71.6850,71.5418,Up 95.0c + Down 6.0c + fees = 101.73c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:29 PT,sum_arb_1h,1h,1796032800,330.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6850,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:29 PT,sum_arb_5m,5m,1796035800,30.5,skip,no_book,,,0.9998,,,,0.00,0.00,71.6850,71.5725,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:54:37 PT,down_ride_15m,15m,1796035500,322.5,skip,side_not_allowed,Up,0.9246,0.9042,0.9450,,,0.00,0.00,71.6830,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:54:41 PT,max_profit,15m,1796035500,318.5,skip,no_signal,,,0.9056,,,,0.00,0.00,71.6830,71.5418,No source strategy has a clear entry in this 15m window (319s left). Cash $13.05.
+2026-11-30 02:54:49 PT,sum_arb_15m,15m,1796035500,310.5,skip,no_arb,,,0.9124,,0.9700,,0.00,0.00,71.6855,71.5418,Up 97.0c + Down 4.0c + fees = 101.47c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:49 PT,sum_arb_1h,1h,1796032800,310.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.6855,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:54:49 PT,sum_arb_5m,5m,1796035800,10.5,skip,no_book,,,0.9999,,,,0.00,0.00,71.6855,71.5725,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:54:57 PT,down_ride_15m,15m,1796035500,302.5,skip,side_not_allowed,Up,0.9480,0.9259,0.9700,,,0.00,0.00,71.6930,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:55:01 PT,max_profit,15m,1796035500,298.5,skip,no_signal,,,0.9274,,,,0.00,0.00,71.6930,71.5418,No source strategy has a clear entry in this 15m window (299s left). Cash $13.05.
+2026-11-30 02:55:09 PT,sum_arb_15m,15m,1796035500,290.5,skip,no_arb,,,0.9499,,0.9900,,0.00,0.00,71.7100,71.5418,Up 99.0c + Down 3.0c + fees = 102.27c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:09 PT,sum_arb_1h,1h,1796032800,290.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7100,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:09 PT,sum_arb_5m,5m,1796036100,290.5,skip,no_arb,,,0.6066,,0.7100,,0.00,0.00,71.7100,71.6823,Up 71.0c + Down 30.0c + fees = 103.91c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:17 PT,down_ride_15m,15m,1796035500,282.5,skip,side_not_allowed,Up,0.9707,0.9614,0.9800,,,0.00,0.00,71.7200,71.5418,This variant only bets Down; the signal says Up.
+2026-11-30 02:55:21 PT,max_profit,15m,1796035500,278.5,skip,no_signal,,,0.9686,,,,0.00,0.00,71.7280,71.5418,No source strategy has a clear entry in this 15m window (278s left). Cash $13.05.
+2026-11-30 02:55:29 PT,sum_arb_15m,15m,1796035500,270.5,skip,no_arb,,,0.9738,,0.9900,,0.00,0.00,71.7330,71.5418,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:29 PT,sum_arb_1h,1h,1796032800,270.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7330,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:29 PT,sum_arb_5m,5m,1796036100,270.5,skip,no_arb,,,0.6965,,0.7300,,0.00,0.00,71.7330,71.6823,Up 73.0c + Down 29.0c + fees = 104.82c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:41 PT,max_profit,15m,1796035500,258.5,skip,no_signal,,,0.9777,,,,0.00,0.00,71.7350,71.5418,No source strategy has a clear entry in this 15m window (258s left). Cash $13.05.
+2026-11-30 02:55:49 PT,sum_arb_15m,15m,1796035500,250.5,skip,no_arb,,,0.9795,,0.9900,,0.00,0.00,71.7350,71.5418,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:49 PT,sum_arb_1h,1h,1796032800,250.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7350,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:55:49 PT,sum_arb_5m,5m,1796036100,250.5,skip,no_arb,,,0.7113,,0.7200,,0.00,0.00,71.7350,71.6823,Up 72.0c + Down 29.0c + fees = 103.85c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:01 PT,max_profit,15m,1796035500,238.5,skip,no_signal,,,0.9821,,,,0.00,0.00,71.7350,71.5418,No source strategy has a clear entry in this 15m window (238s left). Cash $13.05.
+2026-11-30 02:56:01 PT,control,5m,1796036100,238.5,skip,hour_filter,,,0.7164,,,,0.00,0.00,71.7350,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:56:01 PT,model_lead,5m,1796036100,238.5,skip,edge_small,Up,0.7307,0.7164,0.7450,0.7500,-0.0324,0.00,0.00,71.7350,71.6823,Up at 75c: my estimate 73% beats price+fee by only -3.2c (need 4c).
+2026-11-30 02:56:01 PT,trend_volume,5m,1796036100,238.5,skip,volume_conflict,,,0.7164,0.7450,,,0.00,0.00,71.7350,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.66x the volume of opposite ones (need 1.15x).
+2026-11-30 02:56:01 PT,trend_down,5m,1796036100,238.5,skip,hour_filter,,,0.7164,,,,0.00,0.00,71.7350,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:56:01 PT,breakdown,5m,1796036100,238.5,skip,weak_breakout,,,0.7164,0.7450,,,0.00,0.00,71.7350,71.6823,Broke above the 30-min high $71.69 but volume only 0.2x normal (need 2.0x).
+2026-11-30 02:56:01 PT,auto_pick,5m,1796036100,238.5,skip,hour_filter,,,0.7164,,,,0.00,0.00,71.7350,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:56:01 PT,bankroll_20,5m,1796036100,238.5,skip,hour_filter,,,0.7164,,,,0.00,0.00,71.7350,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:56:09 PT,sum_arb_15m,15m,1796035500,230.5,skip,no_arb,,,0.9814,,0.9900,,0.00,0.00,71.7300,71.5418,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:09 PT,sum_arb_1h,1h,1796032800,230.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7300,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:09 PT,sum_arb_5m,5m,1796036100,230.5,skip,no_arb,,,0.7012,,0.7200,,0.00,0.00,71.7300,71.6823,Up 72.0c + Down 30.0c + fees = 104.88c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:21 PT,max_profit,15m,1796035500,218.5,skip,no_signal,,,0.9742,,,,0.00,0.00,71.7125,71.5418,No source strategy has a clear entry in this 15m window (218s left). Cash $13.05.
+2026-11-30 02:56:21 PT,control,5m,1796036100,218.5,skip,hour_filter,,,0.6347,,,,0.00,0.00,71.7125,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:56:21 PT,model_lead,5m,1796036100,218.5,skip,lead_small,Up,0.6123,0.6347,0.5900,,,0.00,0.00,71.7125,71.6823,Lead gate: SOL is $+0.030 past the price to beat our way (Up); need at least $0.036 (0.05% of price).
+2026-11-30 02:56:21 PT,trend_volume,5m,1796036100,218.5,skip,volume_conflict,,,0.6347,0.5900,,,0.00,0.00,71.7125,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.66x the volume of opposite ones (need 1.15x).
+2026-11-30 02:56:21 PT,trend_down,5m,1796036100,218.5,skip,hour_filter,,,0.6347,,,,0.00,0.00,71.7125,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:56:21 PT,breakdown,5m,1796036100,218.5,skip,weak_breakout,,,0.6347,0.5900,,,0.00,0.00,71.7125,71.6823,Broke above the 30-min high $71.69 but volume only 0.2x normal (need 2.0x).
+2026-11-30 02:56:21 PT,auto_pick,5m,1796036100,218.5,skip,hour_filter,,,0.6347,,,,0.00,0.00,71.7125,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:56:21 PT,bankroll_20,5m,1796036100,218.5,skip,hour_filter,,,0.6347,,,,0.00,0.00,71.7125,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:56:29 PT,sum_arb_15m,15m,1796035500,210.5,skip,no_arb,,,0.9765,,0.9860,,0.00,0.00,71.7125,71.5418,Up 98.6c + Down 3.0c + fees = 101.90c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:29 PT,sum_arb_1h,1h,1796032800,210.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7125,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:29 PT,sum_arb_5m,5m,1796036100,210.5,skip,no_arb,,,0.6374,,0.6300,,0.00,0.00,71.7125,71.6823,Up 63.0c + Down 40.0c + fees = 106.31c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:41 PT,max_profit,15m,1796035500,198.5,skip,no_signal,,,0.9839,,,,0.00,0.00,71.7200,71.5418,No source strategy has a clear entry in this 15m window (198s left). Cash $13.05.
+2026-11-30 02:56:41 PT,control,5m,1796036100,198.5,skip,hour_filter,,,0.6747,,,,0.00,0.00,71.7200,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:56:41 PT,model_lead,5m,1796036100,198.5,skip,edge_small,Up,0.6799,0.6747,0.6850,0.6900,-0.0251,0.00,0.00,71.7200,71.6823,Up at 69c: my estimate 68% beats price+fee by only -2.5c (need 4c).
+2026-11-30 02:56:41 PT,trend_volume,5m,1796036100,198.5,skip,volume_conflict,,,0.6747,0.6850,,,0.00,0.00,71.7200,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.65x the volume of opposite ones (need 1.15x).
+2026-11-30 02:56:41 PT,trend_down,5m,1796036100,198.5,skip,hour_filter,,,0.6747,,,,0.00,0.00,71.7200,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:56:41 PT,breakdown,5m,1796036100,198.5,skip,weak_breakout,,,0.6747,0.6850,,,0.00,0.00,71.7200,71.6823,Broke above the 30-min high $71.70 but volume only 1.1x normal (need 2.0x).
+2026-11-30 02:56:41 PT,auto_pick,5m,1796036100,198.5,skip,hour_filter,,,0.6747,,,,0.00,0.00,71.7200,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:56:41 PT,bankroll_20,5m,1796036100,198.5,skip,hour_filter,,,0.6747,,,,0.00,0.00,71.7200,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:56:49 PT,sum_arb_15m,15m,1796035500,190.5,skip,no_arb,,,0.9818,,0.9950,,0.00,0.00,71.7120,71.5418,Up 99.5c + Down 1.2c + fees = 100.82c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:49 PT,sum_arb_1h,1h,1796032800,190.5,skip,no_arb,,,1.0000,,0.9990,,0.00,0.00,71.7120,71.1720,Up 99.9c + Down 0.2c + fees = 100.12c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:56:49 PT,sum_arb_5m,5m,1796036100,190.5,skip,no_arb,,,0.6425,,0.6500,,0.00,0.00,71.7120,71.6823,Up 65.0c + Down 36.0c + fees = 104.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:01 PT,max_profit,15m,1796035500,178.5,skip,no_signal,,,0.9840,,,,0.00,0.00,71.7100,71.5418,No source strategy has a clear entry in this 15m window (178s left). Cash $13.05.
+2026-11-30 02:57:01 PT,control,5m,1796036100,178.5,skip,hour_filter,,,0.6380,,,,0.00,0.00,71.7100,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:57:01 PT,model_lead,5m,1796036100,178.5,skip,timing,,,0.6380,0.5750,,,0.00,0.00,71.7100,71.6823,Only bets with 180-240s left; 178s left now.
+2026-11-30 02:57:01 PT,trend_volume,5m,1796036100,178.5,skip,volume_conflict,,,0.6380,0.5750,,,0.00,0.00,71.7100,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.65x the volume of opposite ones (need 1.15x).
+2026-11-30 02:57:01 PT,trend_down,5m,1796036100,178.5,skip,hour_filter,,,0.6380,,,,0.00,0.00,71.7100,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:57:01 PT,breakdown,5m,1796036100,178.5,skip,weak_breakout,,,0.6380,0.5750,,,0.00,0.00,71.7100,71.6823,Broke above the 30-min high $71.70 but volume only 1.1x normal (need 2.0x).
+2026-11-30 02:57:01 PT,auto_pick,5m,1796036100,178.5,skip,hour_filter,,,0.6380,,,,0.00,0.00,71.7100,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:57:01 PT,bankroll_20,5m,1796036100,178.5,skip,hour_filter,,,0.6380,,,,0.00,0.00,71.7100,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:57:09 PT,sum_arb_15m,15m,1796035500,170.5,skip,no_arb,,,0.9839,,0.9950,,0.00,0.00,71.7055,71.5418,Up 99.5c + Down 1.1c + fees = 100.71c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:09 PT,sum_arb_1h,1h,1796032800,170.5,skip,no_book,,,1.0000,,,,0.00,0.00,71.7055,71.1720,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:57:09 PT,sum_arb_5m,5m,1796036100,170.5,skip,no_arb,,,0.6192,,0.6000,,0.00,0.00,71.7055,71.6823,Up 60.0c + Down 41.0c + fees = 104.37c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:21 PT,max_profit,15m,1796035500,158.5,skip,no_signal,,,0.9784,,,,0.00,0.00,71.6900,71.5418,No source strategy has a clear entry in this 15m window (158s left). Cash $13.05.
+2026-11-30 02:57:21 PT,control,5m,1796036100,158.5,skip,hour_filter,,,0.5418,,,,0.00,0.00,71.6900,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:57:21 PT,trend_volume,5m,1796036100,158.5,skip,volume_conflict,,,0.5418,0.5550,,,0.00,0.00,71.6900,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.65x the volume of opposite ones (need 1.15x).
+2026-11-30 02:57:21 PT,trend_down,5m,1796036100,158.5,skip,hour_filter,,,0.5418,,,,0.00,0.00,71.6900,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:57:21 PT,breakdown,5m,1796036100,158.5,skip,weak_breakout,,,0.5418,0.5550,,,0.00,0.00,71.6900,71.6823,Broke above the 30-min high $71.70 but volume only 1.1x normal (need 2.0x).
+2026-11-30 02:57:21 PT,auto_pick,5m,1796036100,158.5,skip,hour_filter,,,0.5418,,,,0.00,0.00,71.6900,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:57:21 PT,bankroll_20,5m,1796036100,158.5,skip,hour_filter,,,0.5418,,,,0.00,0.00,71.6900,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:57:29 PT,sum_arb_15m,15m,1796035500,150.5,skip,no_arb,,,0.9826,,0.9940,,0.00,0.00,71.6920,71.5418,Up 99.4c + Down 1.0c + fees = 100.51c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:29 PT,sum_arb_1h,1h,1796032800,150.5,skip,no_book,,,1.0000,,,,0.00,0.00,71.6920,71.1720,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:57:29 PT,sum_arb_5m,5m,1796036100,150.5,skip,no_arb,,,0.5542,,0.5300,,0.00,0.00,71.6920,71.6823,Up 53.0c + Down 50.0c + fees = 106.49c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:41 PT,max_profit,15m,1796035500,138.5,skip,no_signal,,,0.9838,,,,0.00,0.00,71.6870,71.5418,No source strategy has a clear entry in this 15m window (138s left). Cash $13.05.
+2026-11-30 02:57:41 PT,control,5m,1796036100,138.5,skip,hour_filter,,,0.5276,,,,0.00,0.00,71.6870,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:57:41 PT,trend_volume,5m,1796036100,138.5,skip,volume_conflict,,,0.5276,0.6400,,,0.00,0.00,71.6870,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.67x the volume of opposite ones (need 1.15x).
+2026-11-30 02:57:41 PT,trend_down,5m,1796036100,138.5,skip,hour_filter,,,0.5276,,,,0.00,0.00,71.6870,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:57:41 PT,breakdown,5m,1796036100,138.5,skip,weak_breakout,,,0.5276,0.6400,,,0.00,0.00,71.6870,71.6823,Broke above the 30-min high $71.72 but volume only 1.1x normal (need 2.0x).
+2026-11-30 02:57:41 PT,auto_pick,5m,1796036100,138.5,skip,hour_filter,,,0.5276,,,,0.00,0.00,71.6870,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:57:41 PT,bankroll_20,5m,1796036100,138.5,skip,hour_filter,,,0.5276,,,,0.00,0.00,71.6870,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:57:49 PT,sum_arb_15m,15m,1796035500,130.5,skip,no_arb,,,0.9892,,0.9990,,0.00,0.00,71.6925,71.5418,Up 99.9c + Down 0.8c + fees = 100.76c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:57:49 PT,sum_arb_1h,1h,1796032800,130.5,skip,no_book,,,1.0000,,,,0.00,0.00,71.6925,71.1720,Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-11-30 02:57:49 PT,sum_arb_5m,5m,1796036100,130.5,skip,no_arb,,,0.5618,,0.6500,,0.00,0.00,71.6925,71.6823,Up 65.0c + Down 38.0c + fees = 106.24c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:58:01 PT,max_profit,15m,1796035500,118.5,skip,no_signal,,,0.9940,,,,0.00,0.00,71.6975,71.5418,No source strategy has a clear entry in this 15m window (118s left). Cash $13.05.
+2026-11-30 02:58:01 PT,control,5m,1796036100,118.5,skip,hour_filter,,,0.5969,,,,0.00,0.00,71.6975,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-3.20.
+2026-11-30 02:58:01 PT,trend_volume,5m,1796036100,118.5,skip,volume_conflict,,,0.5969,0.7150,,,0.00,0.00,71.6975,71.6823,Volume doesn't back the Up move: trend-direction candles average only 0.67x the volume of opposite ones (need 1.15x).
+2026-11-30 02:58:01 PT,trend_down,5m,1796036100,118.5,skip,hour_filter,,,0.5969,,,,0.00,0.00,71.6975,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 2:00 PT hour net $-2.65.
+2026-11-30 02:58:01 PT,breakdown,5m,1796036100,118.5,skip,no_breakout,,,0.5969,0.7150,,,0.00,0.00,71.6975,71.6823,Price is inside its 30-min range ($71.39-$71.75); no breakout.
+2026-11-30 02:58:01 PT,auto_pick,5m,1796036100,118.5,skip,hour_filter,,,0.5969,,,,0.00,0.00,71.6975,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.40.
+2026-11-30 02:58:01 PT,bankroll_20,5m,1796036100,118.5,skip,hour_filter,,,0.5969,,,,0.00,0.00,71.6975,71.6823,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 2:00 PT hour net $-2.19.
+2026-11-30 02:58:09 PT,sum_arb_15m,15m,1796035500,110.4,skip,no_arb,,,0.9966,,0.9990,,0.00,0.00,71.7025,71.5418,Up 99.9c + Down 0.9c + fees = 100.87c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-11-30 02:58:09 PT,sum_arb_1h,1h,1796032800,110.4,skip,no_book,,,1.0000,,,,0.00,0.00,71.7025,71.1720,Need a best ask on both Up and Down to check a sum-of-asks lock.
