@@ -8770,31 +8770,60 @@
     "to": "control",
     "ts_pt": "2026-11-30 05:01:01 PT",
     "why": "trend_down no longer qualifies"
+   },
+   {
+    "from": "control",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      -5.07,
+      2
+     ],
+     "control": [
+      -28.99,
+      11
+     ],
+     "model_lead": [
+      0.19,
+      5
+     ],
+     "trend_down": [
+      -2.73,
+      2
+     ],
+     "trend_volume": [
+      -5.22,
+      3
+     ]
+    },
+    "to": "model_lead",
+    "ts_pt": "2026-11-30 05:21:00 PT",
+    "why": "control no longer qualifies"
    }
   ],
-  "last_check_ws": 1796044500,
-  "leader": "control",
-  "scope": "since_start",
+  "last_check_ws": 1796045700,
+  "leader": "model_lead",
+  "scope": "6h",
   "scores": {
    "breakdown": [
-    19.12,
-    32
+    -2.99,
+    1
    ],
    "control": [
-    78.69,
-    614
+    -28.99,
+    11
    ],
    "model_lead": [
-    -29.61,
-    129
+    0.19,
+    5
    ],
    "trend_down": [
-    -15.51,
-    141
+    -2.73,
+    2
    ],
    "trend_volume": [
-    -26.42,
-    155
+    -5.22,
+    3
    ]
   }
  },
@@ -8803,7 +8832,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "control",
+  "following": "model_lead",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -9054,7 +9083,18 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [],
+ "open": [
+  {
+   "shares": 5.0,
+   "side": "Up",
+   "tf": "5m",
+   "total_cost": 2.78694,
+   "trade_id": "W004071",
+   "ts_fill": 1796045763.0530548,
+   "variant": "model_lead",
+   "window_start": 1796045700
+  }
+ ],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10455,22 +10495,6 @@
   }
  },
  "ptb": {
-  "1796037300": {
-   "p": 71.47461666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1796037600": {
-   "p": 71.5353,
-   "src": "own_spot_samples_60s"
-  },
-  "1796037900": {
-   "p": 71.46925,
-   "src": "own_spot_samples_60s"
-  },
-  "1796038200": {
-   "p": 71.50211666666668,
-   "src": "own_spot_samples_60s"
-  },
   "1796038500": {
    "p": 71.33231666666667,
    "src": "own_spot_samples_60s"
@@ -10554,10 +10578,26 @@
   "1796044500": {
    "p": 71.334,
    "src": "own_spot_samples_60s"
+  },
+  "1796044800": {
+   "p": 71.21771666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1796045100": {
+   "p": 71.29761666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1796045400": {
+   "p": 71.29445000000001,
+   "src": "own_spot_samples_60s"
+  },
+  "1796045700": {
+   "p": 71.00106666666667,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4070,
+ "seq": 4071,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11723,7 +11763,6 @@
    "5m:1795583700"
   ],
   "model_lead": [
-   1795592400,
    1795593000,
    1795594800,
    1795595100,
@@ -11802,7 +11841,8 @@
    1796029200,
    1796031300,
    1796040300,
-   1796044200
+   1796044200,
+   1796045700
   ],
   "price_lag_15m": [
    1795570200,
