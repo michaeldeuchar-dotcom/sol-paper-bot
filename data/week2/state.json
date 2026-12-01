@@ -7120,46 +7120,9 @@
   }
  },
  "auto_pick": {
-  "cand": "trend_down",
-  "cand_n": 1,
+  "cand": null,
+  "cand_n": 0,
   "history": [
-   {
-    "from": "trend_volume",
-    "scope": "6h",
-    "scores": {
-     "breakdown": [
-      1.09,
-      1
-     ],
-     "control": [
-      27.83,
-      36
-     ],
-     "down_ride": [
-      6.19,
-      11
-     ],
-     "model_lead": [
-      3.81,
-      12
-     ],
-     "ride_favorite_80": [
-      1.6,
-      32
-     ],
-     "trend_down": [
-      10.47,
-      10
-     ],
-     "trend_volume": [
-      23.56,
-      13
-     ]
-    },
-    "to": "control",
-    "ts_pt": "2026-11-23 23:06:00 PT",
-    "why": "best at 2 straight checks"
-   },
    {
     "from": "control",
     "scope": "6h",
@@ -8764,22 +8727,51 @@
     "to": "model_lead",
     "ts_pt": "2026-12-01 05:26:00 PT",
     "why": "control no longer qualifies"
+   },
+   {
+    "from": "model_lead",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      8.58,
+      3
+     ],
+     "control": [
+      0.0,
+      0
+     ],
+     "model_lead": [
+      5.09,
+      4
+     ],
+     "trend_down": [
+      9.47,
+      8
+     ],
+     "trend_volume": [
+      2.51,
+      1
+     ]
+    },
+    "to": "trend_down",
+    "ts_pt": "2026-12-01 07:06:01 PT",
+    "why": "model_lead no longer qualifies"
    }
   ],
-  "last_check_ws": 1796137200,
-  "leader": "model_lead",
+  "last_check_ws": 1796138400,
+  "leader": "trend_down",
   "scope": "6h",
   "scores": {
    "breakdown": [
-    8.58,
-    3
+    11.24,
+    4
    ],
    "control": [
-    0.0,
-    0
+    8.46,
+    3
    ],
    "model_lead": [
-    2.35,
+    7.4,
     5
    ],
    "trend_down": [
@@ -9048,7 +9040,18 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [],
+ "open": [
+  {
+   "shares": 9.66,
+   "side": "Up",
+   "tf": "5m",
+   "total_cost": 4.99905,
+   "trade_id": "W004187",
+   "ts_fill": 1796138533.8366787,
+   "variant": "control",
+   "window_start": 1796138400
+  }
+ ],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10449,22 +10452,6 @@
   }
  },
  "ptb": {
-  "1796130000": {
-   "p": 73.85560000000001,
-   "src": "own_spot_samples_60s"
-  },
-  "1796130300": {
-   "p": 73.83923333333334,
-   "src": "own_spot_samples_60s"
-  },
-  "1796130600": {
-   "p": 73.81661666666668,
-   "src": "own_spot_samples_60s"
-  },
-  "1796130900": {
-   "p": 73.72108333333334,
-   "src": "own_spot_samples_60s"
-  },
   "1796131200": {
    "p": 73.48695,
    "src": "own_spot_samples_60s"
@@ -10548,10 +10535,26 @@
   "1796137200": {
    "p": 73.53386666666667,
    "src": "own_spot_samples_60s"
+  },
+  "1796137500": {
+   "p": 73.21748333333333,
+   "src": "own_spot_samples_60s"
+  },
+  "1796137800": {
+   "p": 73.125,
+   "src": "own_spot_samples_60s"
+  },
+  "1796138100": {
+   "p": 72.96086206896551,
+   "src": "own_spot_samples_60s"
+  },
+  "1796138400": {
+   "p": 72.80425,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4181,
+ "seq": 4187,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11267,13 +11270,10 @@
    1796106300,
    1796126400,
    1796131200,
-   1796133600
+   1796133600,
+   1796138100
   ],
   "control": [
-   1795905000,
-   1795905300,
-   1795905600,
-   1795905900,
    1795906200,
    1795914000,
    1795914600,
@@ -11349,7 +11349,11 @@
    1796089200,
    1796089500,
    1796089800,
-   1796090100
+   1796090100,
+   1796137500,
+   1796137800,
+   1796138100,
+   1796138400
   ],
   "crowd": [
    1795568700,
@@ -11735,7 +11739,6 @@
    "5m:1795583700"
   ],
   "model_lead": [
-   1795623900,
    1795636200,
    1795641000,
    1795655100,
@@ -11814,7 +11817,8 @@
    1796126400,
    1796130300,
    1796130900,
-   1796131800
+   1796131800,
+   1796137800
   ],
   "price_lag_15m": [
    1795570200,
