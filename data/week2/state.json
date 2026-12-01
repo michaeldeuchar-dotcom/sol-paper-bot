@@ -7124,43 +7124,6 @@
   "cand_n": 0,
   "history": [
    {
-    "from": "trend_down",
-    "scope": "6h",
-    "scores": {
-     "breakdown": [
-      0.0,
-      0
-     ],
-     "control": [
-      1.78,
-      35
-     ],
-     "down_ride": [
-      0.31,
-      3
-     ],
-     "model_lead": [
-      0.0,
-      0
-     ],
-     "ride_favorite_80": [
-      -26.07,
-      46
-     ],
-     "trend_down": [
-      1.49,
-      11
-     ],
-     "trend_volume": [
-      -1.38,
-      7
-     ]
-    },
-    "to": "control",
-    "ts_pt": "2026-11-23 12:01:01 PT",
-    "why": "best at 2 straight checks"
-   },
-   {
     "from": "control",
     "scope": "6h",
     "scores": {
@@ -8796,31 +8759,60 @@
     "to": "trend_down",
     "ts_pt": "2026-11-30 23:36:01 PT",
     "why": "best at 2 straight checks"
+   },
+   {
+    "from": "trend_down",
+    "scope": "since_start",
+    "scores": {
+     "breakdown": [
+      21.82,
+      35
+     ],
+     "control": [
+      63.69,
+      637
+     ],
+     "model_lead": [
+      -40.8,
+      143
+     ],
+     "trend_down": [
+      -3.88,
+      155
+     ],
+     "trend_volume": [
+      -22.57,
+      164
+     ]
+    },
+    "to": "control",
+    "ts_pt": "2026-12-01 03:01:00 PT",
+    "why": "trend_down no longer qualifies"
    }
   ],
-  "last_check_ws": 1796115300,
-  "leader": "trend_down",
-  "scope": "6h",
+  "last_check_ws": 1796122800,
+  "leader": "control",
+  "scope": "since_start",
   "scores": {
    "breakdown": [
-    2.81,
-    1
+    21.82,
+    35
    ],
    "control": [
-    0.0,
-    0
+    63.69,
+    637
    ],
    "model_lead": [
-    -2.79,
-    2
+    -40.8,
+    143
    ],
    "trend_down": [
-    6.59,
-    9
+    -3.88,
+    155
    ],
    "trend_volume": [
-    0.71,
-    6
+    -22.57,
+    164
    ]
   }
  },
@@ -8829,7 +8821,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "trend_down",
+  "following": "control",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -9080,7 +9072,18 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [],
+ "open": [
+  {
+   "shares": 5.0,
+   "side": "Down",
+   "tf": "5m",
+   "total_cost": 3.231585,
+   "trade_id": "W004152",
+   "ts_fill": 1796122870.5185616,
+   "variant": "auto_pick",
+   "window_start": 1796122800
+  }
+ ],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10481,22 +10484,6 @@
   }
  },
  "ptb": {
-  "1796114400": {
-   "p": 73.11618333333332,
-   "src": "own_spot_samples_60s"
-  },
-  "1796114700": {
-   "p": 73.20148333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1796115000": {
-   "p": 73.18318333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1796115300": {
-   "p": 73.23393333333334,
-   "src": "own_spot_samples_60s"
-  },
   "1796115600": {
    "p": 73.20121666666665,
    "src": "own_spot_samples_60s"
@@ -10580,10 +10567,26 @@
   "1796121600": {
    "p": 73.34626666666666,
    "src": "own_spot_samples_60s"
+  },
+  "1796121900": {
+   "p": 73.47891666666666,
+   "src": "own_spot_samples_60s"
+  },
+  "1796122200": {
+   "p": 73.58921666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1796122500": {
+   "p": 73.54146666666666,
+   "src": "own_spot_samples_60s"
+  },
+  "1796122800": {
+   "p": 73.63461666666667,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4151,
+ "seq": 4152,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11098,7 +11101,6 @@
    1795581300
   ],
   "auto_pick": [
-   1795817400,
    1795817700,
    1795818000,
    1795818300,
@@ -11177,7 +11179,8 @@
    1796089200,
    1796089500,
    1796089800,
-   1796090100
+   1796090100,
+   1796122800
   ],
   "bankroll_20": [
    1795570800,
