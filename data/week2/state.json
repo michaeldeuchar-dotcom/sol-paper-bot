@@ -7124,43 +7124,6 @@
   "cand_n": 0,
   "history": [
    {
-    "from": "control",
-    "scope": "6h",
-    "scores": {
-     "breakdown": [
-      1.09,
-      1
-     ],
-     "control": [
-      21.98,
-      39
-     ],
-     "down_ride": [
-      0.9,
-      11
-     ],
-     "model_lead": [
-      9.08,
-      10
-     ],
-     "ride_favorite_80": [
-      -0.22,
-      38
-     ],
-     "trend_down": [
-      10.47,
-      10
-     ],
-     "trend_volume": [
-      23.56,
-      13
-     ]
-    },
-    "to": "trend_volume",
-    "ts_pt": "2026-11-23 22:16:00 PT",
-    "why": "best at 2 straight checks"
-   },
-   {
     "from": "trend_volume",
     "scope": "6h",
     "scores": {
@@ -8772,31 +8735,60 @@
     "to": "control",
     "ts_pt": "2026-12-01 05:21:00 PT",
     "why": "model_lead no longer qualifies"
+   },
+   {
+    "from": "control",
+    "scope": "6h",
+    "scores": {
+     "breakdown": [
+      1.57,
+      1
+     ],
+     "control": [
+      0.0,
+      0
+     ],
+     "model_lead": [
+      2.3,
+      5
+     ],
+     "trend_down": [
+      0.0,
+      0
+     ],
+     "trend_volume": [
+      0.0,
+      0
+     ]
+    },
+    "to": "model_lead",
+    "ts_pt": "2026-12-01 05:26:00 PT",
+    "why": "control no longer qualifies"
    }
   ],
-  "last_check_ws": 1796131200,
-  "leader": "control",
-  "scope": "since_start",
+  "last_check_ws": 1796132400,
+  "leader": "model_lead",
+  "scope": "6h",
   "scores": {
    "breakdown": [
-    23.39,
-    36
+    4.61,
+    2
    ],
    "control": [
-    63.69,
-    637
+    0.0,
+    0
    ],
    "model_lead": [
-    -35.09,
-    145
+    4.56,
+    6
    ],
    "trend_down": [
-    -3.88,
-    155
+    0.0,
+    0
    ],
    "trend_volume": [
-    -22.57,
-    164
+    0.0,
+    0
    ]
   }
  },
@@ -8805,7 +8797,7 @@
   "busted": false,
   "busted_at": null,
   "equity": 0.8212,
-  "following": "control",
+  "following": "model_lead",
   "funded": true,
   "goal": 1000.0,
   "goal_reached": false,
@@ -9058,14 +9050,24 @@
  },
  "open": [
   {
-   "shares": 5.12,
+   "shares": 5.0,
+   "side": "Down",
+   "tf": "15m",
+   "total_cost": 3.8638399999999997,
+   "trade_id": "W004168",
+   "ts_fill": 1796132310.5278466,
+   "variant": "down_ride_15m",
+   "window_start": 1796131800
+  },
+  {
+   "shares": 5.0,
    "side": "Down",
    "tf": "5m",
-   "total_cost": 2.0820633600000003,
-   "trade_id": "W004166",
-   "ts_fill": 1796131262.5052345,
-   "variant": "breakdown",
-   "window_start": 1796131200
+   "total_cost": 2.8862400000000004,
+   "trade_id": "W004169",
+   "ts_fill": 1796132482.7564168,
+   "variant": "trend_down",
+   "window_start": 1796132400
   }
  ],
  "price_lag_logged": {
@@ -10468,22 +10470,6 @@
   }
  },
  "ptb": {
-  "1796124000": {
-   "p": 73.66151666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1796124300": {
-   "p": 73.68083333333334,
-   "src": "own_spot_samples_60s"
-  },
-  "1796124600": {
-   "p": 73.66531666666667,
-   "src": "own_spot_samples_60s"
-  },
-  "1796124900": {
-   "p": 73.73896666666666,
-   "src": "own_spot_samples_60s"
-  },
   "1796125200": {
    "p": 73.71588333333332,
    "src": "own_spot_samples_60s"
@@ -10567,10 +10553,26 @@
   "1796131200": {
    "p": 73.48695,
    "src": "own_spot_samples_60s"
+  },
+  "1796131500": {
+   "p": 73.36615,
+   "src": "own_spot_samples_60s"
+  },
+  "1796131800": {
+   "p": 73.4205,
+   "src": "own_spot_samples_60s"
+  },
+  "1796132100": {
+   "p": 73.3315,
+   "src": "own_spot_samples_60s"
+  },
+  "1796132400": {
+   "p": 73.27335,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4166,
+ "seq": 4169,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11579,7 +11581,8 @@
    1796112000,
    1796112900,
    1796119200,
-   1796130000
+   1796130000,
+   1796131800
   ],
   "down_ride_xo": [
    1795503600,
@@ -11749,7 +11752,6 @@
    "5m:1795583700"
   ],
   "model_lead": [
-   1795617300,
    1795623900,
    1795636200,
    1795641000,
@@ -11828,7 +11830,8 @@
    1796115300,
    1796126400,
    1796130300,
-   1796130900
+   1796130900,
+   1796131800
   ],
   "price_lag_15m": [
    1795570200,
@@ -12187,7 +12190,6 @@
    1795611600
   ],
   "trend_down": [
-   1795599600,
    1795599900,
    1795600200,
    1795606800,
@@ -12266,7 +12268,8 @@
    1796106600,
    1796107200,
    1796107500,
-   1796107800
+   1796107800,
+   1796132400
   ],
   "trend_volume": [
    1795709400,
