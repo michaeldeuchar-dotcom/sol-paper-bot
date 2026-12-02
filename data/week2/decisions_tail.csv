@@ -1,12 +1,4 @@
 ts_pt,variant,timeframe,window_start,secs_left,action,reason,side,est_prob,model_p_up,market_p_up,ask,edge,stake,shares,spot,price_to_beat,english
-2026-12-02 07:12:34 PT,sum_arb_1h,1h,1796223600,2845.4,skip,no_arb,,,0.1860,,0.2400,,0.00,0.00,71.8150,72.2158,Up 24.0c + Down 80.0c + fees = 106.40c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 07:12:34 PT,sum_arb_5m,5m,1796224200,145.4,skip,no_arb,,,0.0263,,0.0700,,0.00,0.00,71.8150,71.9936,Up 7.0c + Down 94.0c + fees = 101.85c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 07:12:40 PT,trend_volume,5m,1796224200,139.4,skip,choppy,,,0.0233,0.0700,,,0.00,0.00,71.8150,71.9936,"Choppy: price went back and forth (straightness 0.03, need 0.15)."
-2026-12-02 07:12:40 PT,trend_down,5m,1796224200,139.4,skip,choppy,,,0.0233,0.0700,,,0.00,0.00,71.8150,71.9936,"Choppy: price went back and forth (straightness 0.03, need 0.12)."
-2026-12-02 07:12:40 PT,breakdown,5m,1796224200,139.4,skip,no_breakout,,,0.0233,0.0700,,,0.00,0.00,71.8150,71.9936,Price is inside its 30-min range ($71.75-$72.48); no breakout.
-2026-12-02 07:12:40 PT,bankroll_20,5m,1796224200,139.4,skip,hour_filter,,,0.0233,,,,0.00,0.00,71.8150,71.9936,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 7:00 PT hour net $-1.12.
-2026-12-02 07:12:40 PT,maker_control,5m,1796224200,139.4,skip,maker_resting,Down,,0.0233,,,,0.00,0.00,71.8150,71.9936,Resting Down bid for 8.19 sh at 61c (0.00 sh traded through so far); model 98%.
-2026-12-02 07:12:44 PT,max_profit,15m,1796223600,135.4,skip,no_signal,,,0.0000,,,,0.00,0.00,71.8200,72.2158,No source strategy has a clear entry in this 15m window (135s left). Cash $13.05.
 2026-12-02 07:12:54 PT,sum_arb_15m,15m,1796223600,125.4,skip,no_book,,,0.0000,,,,0.00,0.00,71.7750,72.2158,Need a best ask on both Up and Down to check a sum-of-asks lock.
 2026-12-02 07:12:54 PT,sum_arb_1h,1h,1796223600,2825.4,skip,no_arb,,,0.1640,,0.1900,,0.00,0.00,71.7750,72.2158,Up 19.0c + Down 83.0c + fees = 104.06c/share (need ≤ 98.0c for a locked profit of at least 2c).
 2026-12-02 07:12:54 PT,sum_arb_5m,5m,1796224200,125.4,skip,no_arb,,,0.0046,,0.0200,,0.00,0.00,71.7750,71.9936,Up 2.0c + Down 99.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
@@ -1498,3 +1490,11 @@ ts_pt,variant,timeframe,window_start,secs_left,action,reason,side,est_prob,model
 2026-12-02 08:08:16 PT,sum_arb_1h,1h,1796227200,3103.7,skip,no_arb,,,0.5061,,0.5100,,0.00,0.00,72.1800,72.1722,Up 51.0c + Down 52.0c + fees = 106.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
 2026-12-02 08:08:16 PT,sum_arb_5m,5m,1796227500,103.7,skip,no_arb,,,0.9283,,0.9900,,0.00,0.00,72.1800,72.0631,Up 99.0c + Down 2.0c + fees = 101.21c/share (need ≤ 98.0c for a locked profit of at least 2c).
 2026-12-02 08:08:18 PT,down_ride_15m,15m,1796227200,401.7,skip,side_not_allowed,Up,0.5037,0.5174,0.4900,,,0.00,0.00,72.1800,72.1722,This variant only bets Down; the signal says Up.
+2026-12-02 08:08:20 PT,control,5m,1796227500,99.7,skip,hour_filter,,,0.9338,,,,0.00,0.00,72.1800,72.0631,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 8:00 PT hour net $-25.21.
+2026-12-02 08:08:20 PT,trend_volume,5m,1796227500,99.7,skip,choppy,,,0.9338,0.9900,,,0.00,0.00,72.1800,72.0631,"Choppy: price went back and forth (straightness 0.06, need 0.15)."
+2026-12-02 08:08:20 PT,trend_down,5m,1796227500,99.7,skip,choppy,,,0.9338,0.9900,,,0.00,0.00,72.1800,72.0631,"Choppy: price went back and forth (straightness 0.06, need 0.12)."
+2026-12-02 08:08:20 PT,breakdown,5m,1796227500,99.7,skip,no_breakout,,,0.9338,0.9900,,,0.00,0.00,72.1800,72.0631,Price is inside its 30-min range ($71.60-$72.22); no breakout.
+2026-12-02 08:08:20 PT,auto_pick,5m,1796227500,99.7,skip,hour_filter,,,0.9338,,,,0.00,0.00,72.1800,72.0631,Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 8:00 PT hour net $-17.32.
+2026-12-02 08:08:20 PT,bankroll_20,5m,1796227500,99.7,skip,hour_filter,,,0.9338,,,,0.00,0.00,72.1800,72.0631,Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 8:00 PT hour net $-29.72.
+2026-12-02 08:08:20 PT,maker_control,5m,1796227500,99.7,skip,maker_max_placements,,,0.9338,,,,0.00,0.00,72.1800,72.0631,Already placed 3 orders this window.
+2026-12-02 08:08:22 PT,max_profit,15m,1796227200,397.7,skip,no_signal,,,0.5064,,,,0.00,0.00,72.1750,72.1722,No source strategy has a clear entry in this 15m window (398s left). Cash $13.05.
