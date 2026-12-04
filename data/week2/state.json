@@ -7124,43 +7124,6 @@
   "cand_n": 0,
   "history": [
    {
-    "from": "ride_favorite_80",
-    "scope": "6h",
-    "scores": {
-     "breakdown": [
-      -2.49,
-      1
-     ],
-     "control": [
-      10.18,
-      21
-     ],
-     "down_ride": [
-      1.74,
-      3
-     ],
-     "model_lead": [
-      -0.3,
-      4
-     ],
-     "ride_favorite_80": [
-      4.45,
-      6
-     ],
-     "trend_down": [
-      -3.32,
-      5
-     ],
-     "trend_volume": [
-      -5.53,
-      4
-     ]
-    },
-    "to": "control",
-    "ts_pt": "2026-11-24 12:31:01 PT",
-    "why": "best at 2 straight checks"
-   },
-   {
     "from": "control",
     "scope": "6h",
     "scores": {
@@ -8700,10 +8663,39 @@
     "to": "control",
     "ts_pt": "2026-12-04 07:11:01 PT",
     "why": "best at 2 straight checks"
+   },
+   {
+    "from": "control",
+    "scope": "since_start",
+    "scores": {
+     "breakdown": [
+      24.91,
+      59
+     ],
+     "control": [
+      22.02,
+      713
+     ],
+     "model_lead": [
+      -29.47,
+      185
+     ],
+     "trend_down": [
+      -15.37,
+      221
+     ],
+     "trend_volume": [
+      -20.04,
+      206
+     ]
+    },
+    "to": "breakdown",
+    "ts_pt": "2026-12-04 07:31:01 PT",
+    "why": "best at 2 straight checks"
    }
   ],
-  "last_check_ws": 1796397000,
-  "leader": "control",
+  "last_check_ws": 1796398200,
+  "leader": "breakdown",
   "scope": "since_start",
   "scores": {
    "breakdown": [
@@ -8711,8 +8703,8 @@
     59
    ],
    "control": [
-    30.13,
-    711
+    22.02,
+    713
    ],
    "model_lead": [
     -29.47,
@@ -8971,29 +8963,29 @@
  },
  "maker_orders": {
   "maker_control": {
-   "cancel_ts": 1796397087.4207883,
-   "cond": "0x01530417a03576c1a6da4d358085d8eb56000000000000000000000000000000",
+   "cancel_ts": 1796398470.0,
+   "cond": "0x01b540c3a021e101f392b9a9b5560b0179000000000000000000000000000000",
    "filled": 0.0,
-   "limit": 0.48,
-   "market_ask": 0.52,
-   "note": "rounded $1.00 up to $2.40 for the 5-share minimum",
-   "p_side": 0.5118890047063855,
-   "p_up": 0.4881109952936145,
-   "placed_ts": 1796397075.4169407,
-   "placements": 3,
-   "ptb": 64.5286,
+   "limit": 0.55,
+   "market_ask": 0.65,
+   "note": "rounded $1.00 up to $2.75 for the 5-share minimum",
+   "p_side": 0.5818910238748305,
+   "p_up": 0.4181089761251695,
+   "placed_ts": 1796398269.8903337,
+   "placements": 2,
+   "ptb": 64.18741666666666,
    "ptb_src": "own_spot_samples_60s",
    "seen": [],
    "shares": 5.0,
    "side": "Down",
-   "slug": "sol-updown-5m-1796397000",
-   "spot": 64.521,
+   "slug": "sol-updown-5m-1796398200",
+   "spot": 64.134,
    "status": "done",
    "tf": "5m",
-   "title": "Solana Up or Down - December 4, 10:10AM-10:15AM ET",
-   "token": "598989398895993231063333506921680732211608945049844477063498473889513603073",
-   "vol": 1.6256714414038755,
-   "ws": 1796397000
+   "title": "Solana Up or Down - December 4, 10:30AM-10:35AM ET",
+   "token": "772559153127852295361562771424667690280507443004143891631929489906758320129",
+   "vol": 1.6333386236272376,
+   "ws": 1796398200
   }
  },
  "max_profit": {
@@ -9011,38 +9003,7 @@
   "start": 100.0,
   "variant": "max_profit"
  },
- "open": [
-  {
-   "shares": 6.52,
-   "side": "Down",
-   "tf": "5m",
-   "total_cost": 3.11256976,
-   "trade_id": "W004634",
-   "ts_fill": 1796397084.0706005,
-   "variant": "control",
-   "window_start": 1796397000
-  },
-  {
-   "shares": 6.28,
-   "side": "Down",
-   "tf": "5m",
-   "total_cost": 2.99799664,
-   "trade_id": "W004635",
-   "ts_fill": 1796397084.0745828,
-   "variant": "auto_pick",
-   "window_start": 1796397000
-  },
-  {
-   "shares": 5.0,
-   "side": "Up",
-   "tf": "5m",
-   "total_cost": 3.90858,
-   "trade_id": "W004636",
-   "ts_fill": 1796397230.2296371,
-   "variant": "late_lead",
-   "window_start": 1796397000
-  }
- ],
+ "open": [],
  "price_lag_logged": {
   "price_lag_15m:15m:1795557600:stale_edge:Up": 1795557997.095512,
   "price_lag_15m:15m:1795558500:stale_edge:Down": 1795559211.7751322,
@@ -10443,22 +10404,6 @@
   }
  },
  "ptb": {
-  "1796390100": {
-   "p": 65.74216666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1796390400": {
-   "p": 65.79388333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1796390700": {
-   "p": 65.5694,
-   "src": "own_spot_samples_60s"
-  },
-  "1796391000": {
-   "p": 65.77114999999999,
-   "src": "own_spot_samples_60s"
-  },
   "1796391300": {
    "p": 66.35056666666667,
    "src": "own_spot_samples_60s"
@@ -10542,10 +10487,26 @@
   "1796397300": {
    "p": 64.54236666666667,
    "src": "own_spot_samples_60s"
+  },
+  "1796397600": {
+   "p": 64.61875,
+   "src": "own_spot_samples_60s"
+  },
+  "1796397900": {
+   "p": 64.26426666666667,
+   "src": "own_spot_samples_60s"
+  },
+  "1796398200": {
+   "p": 64.18741666666666,
+   "src": "own_spot_samples_60s"
+  },
+  "1796398500": {
+   "p": 64.06475,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4636,
+ "seq": 4640,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11060,8 +11021,6 @@
    1795581300
   ],
   "auto_pick": [
-   1796078400,
-   1796078700,
    1796087100,
    1796087400,
    1796088000,
@@ -11139,7 +11098,9 @@
    1796337900,
    1796338500,
    1796347500,
-   1796397000
+   1796397000,
+   1796397300,
+   1796397900
   ],
   "bankroll_20": [
    1795571100,
@@ -11285,8 +11246,6 @@
    1796370600
   ],
   "control": [
-   1796088900,
-   1796089200,
    1796089500,
    1796089800,
    1796090100,
@@ -11364,7 +11323,9 @@
    1796349300,
    1796396400,
    1796396700,
-   1796397000
+   1796397000,
+   1796397300,
+   1796397900
   ],
   "crowd": [
    1795568700,
