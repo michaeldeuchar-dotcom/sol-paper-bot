@@ -7124,43 +7124,6 @@
   "cand_n": 0,
   "history": [
    {
-    "from": "trend_volume",
-    "scope": "6h",
-    "scores": {
-     "breakdown": [
-      10.05,
-      4
-     ],
-     "control": [
-      14.88,
-      32
-     ],
-     "down_ride": [
-      2.42,
-      15
-     ],
-     "model_lead": [
-      2.66,
-      14
-     ],
-     "ride_favorite_80": [
-      -5.02,
-      25
-     ],
-     "trend_down": [
-      5.25,
-      10
-     ],
-     "trend_volume": [
-      4.64,
-      9
-     ]
-    },
-    "to": "control",
-    "ts_pt": "2026-11-24 03:06:00 PT",
-    "why": "best at 2 straight checks"
-   },
-   {
     "from": "control",
     "scope": "6h",
     "scores": {
@@ -8716,31 +8679,60 @@
     "to": "trend_down",
     "ts_pt": "2026-12-03 17:01:01 PT",
     "why": "control no longer qualifies"
+   },
+   {
+    "from": "trend_down",
+    "scope": "since_start",
+    "scores": {
+     "breakdown": [
+      24.91,
+      59
+     ],
+     "control": [
+      24.69,
+      709
+     ],
+     "model_lead": [
+      -35.4,
+      184
+     ],
+     "trend_down": [
+      -0.03,
+      214
+     ],
+     "trend_volume": [
+      -12.5,
+      204
+     ]
+    },
+    "to": "breakdown",
+    "ts_pt": "2026-12-04 03:01:01 PT",
+    "why": "trend_down no longer qualifies"
    }
   ],
-  "last_check_ws": 1796349300,
-  "leader": "trend_down",
-  "scope": "6h",
+  "last_check_ws": 1796382600,
+  "leader": "breakdown",
+  "scope": "since_start",
   "scores": {
    "breakdown": [
-    0.0,
-    0
+    24.91,
+    59
    ],
    "control": [
-    -12.58,
-    9
+    24.69,
+    709
    ],
    "model_lead": [
-    0.08,
-    2
+    -35.4,
+    184
    ],
    "trend_down": [
-    4.93,
-    7
+    -0.03,
+    214
    ],
    "trend_volume": [
-    0.0,
-    0
+    -12.5,
+    204
    ]
   }
  },
@@ -8987,29 +8979,29 @@
  },
  "maker_orders": {
   "maker_control": {
-   "cancel_ts": 1796381670.0,
-   "cond": "0x01c62fb0e598253ee23386000d56ab9dcb000000000000000000000000000000",
+   "cancel_ts": 1796382870.0,
+   "cond": "0x014488caaf913e8565cba9903d86ddb7e4000000000000000000000000000000",
    "filled": 0.0,
-   "limit": 0.61,
-   "market_ask": 0.84,
-   "note": "rounded $1.00 up to $3.05 for the 5-share minimum",
-   "p_side": 0.6475492414792084,
-   "p_up": 0.35245075852079155,
-   "placed_ts": 1796381461.7046263,
-   "placements": 1,
-   "ptb": 67.26448333333333,
+   "limit": 0.57,
+   "market_ask": 0.62,
+   "note": "rounded $1.00 up to $2.85 for the 5-share minimum",
+   "p_side": 0.6002051353379461,
+   "p_up": 0.6002051353379461,
+   "placed_ts": 1796382670.9396427,
+   "placements": 2,
+   "ptb": 66.73438333333334,
    "ptb_src": "own_spot_samples_60s",
    "seen": [],
    "shares": 5.0,
-   "side": "Down",
-   "slug": "sol-updown-5m-1796381400",
-   "spot": 67.19,
+   "side": "Up",
+   "slug": "sol-updown-5m-1796382600",
+   "spot": 66.78,
    "status": "done",
    "tf": "5m",
-   "title": "Solana Up or Down - December 4, 5:50AM-5:55AM ET",
-   "token": "802477718617402877353615961032867746607359542216690630452462873579259691009",
-   "vol": 1.1567711980127549,
-   "ws": 1796381400
+   "title": "Solana Up or Down - December 4, 6:10AM-6:15AM ET",
+   "token": "573402550889987853599014067192762192972951330821828493026729403841958117376",
+   "vol": 1.0870526541648307,
+   "ws": 1796382600
   }
  },
  "max_profit": {
@@ -10428,22 +10420,6 @@
   }
  },
  "ptb": {
-  "1796374500": {
-   "p": 66.47108333333333,
-   "src": "own_spot_samples_60s"
-  },
-  "1796374800": {
-   "p": 66.84451666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1796375100": {
-   "p": 66.86381666666666,
-   "src": "own_spot_samples_60s"
-  },
-  "1796375400": {
-   "p": 66.86006666666667,
-   "src": "own_spot_samples_60s"
-  },
   "1796375700": {
    "p": 66.76576666666666,
    "src": "own_spot_samples_60s"
@@ -10527,10 +10503,26 @@
   "1796381700": {
    "p": 66.95001666666667,
    "src": "own_spot_samples_60s"
+  },
+  "1796382000": {
+   "p": 67.0019,
+   "src": "own_spot_samples_60s"
+  },
+  "1796382300": {
+   "p": 66.74995,
+   "src": "own_spot_samples_60s"
+  },
+  "1796382600": {
+   "p": 66.73438333333334,
+   "src": "own_spot_samples_60s"
+  },
+  "1796382900": {
+   "p": 66.98878333333333,
+   "src": "own_spot_samples_60s"
   }
  },
  "scale_pos": {},
- "seq": 4609,
+ "seq": 4610,
  "spot_hist": [
   [
    1795727090.0749362,
@@ -11680,7 +11672,6 @@
    1796220000
   ],
   "late_lead": [
-   1796278200,
    1796278500,
    1796279400,
    1796280600,
@@ -11759,7 +11750,8 @@
    1796375100,
    1796378400,
    1796379900,
-   1796381100
+   1796381100,
+   1796382300
   ],
   "max_profit": [
    "5m:1795545900",
